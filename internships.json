@@ -920,17 +920,6 @@
   },
   {
     "company": "Anduril",
-    "title": "2027 Flight Software Engineer Intern",
-    "location": "Costa Mesa, California, United States",
-    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007",
-    "date_found": "2026-09-15",
-    "disciplines": [
-      "Air Dominance & Strike"
-    ],
-    "category": "software"
-  },
-  {
-    "company": "Anduril",
     "title": "2027 Flight Test Engineer Intern",
     "location": "Costa Mesa, California, United States",
     "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
@@ -1643,17 +1632,6 @@
   },
   {
     "company": "Astranis",
-    "title": "Production Quality Intern (Winter 2027)",
-    "location": "San Francisco",
-    "url": "https://job-boards.greenhouse.io/astranis/jobs/4705677006",
-    "date_found": "2026-09-19",
-    "disciplines": [
-      "Production & Manufacturing Internships"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Astranis",
     "title": "Propulsion Manufacturing Intern (Summer 2027)",
     "location": "San Francisco",
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4705648006",
@@ -2036,15 +2014,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027 Endicott NY Hybrid",
-    "location": "Endicott, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131991BR/Contracts-Intern-Summer-2027-Endicott-NY-Hybrid",
-    "date_found": "2026-11-07",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Contracts Intern Summer 2027 Fort Wayne IN",
     "location": "Fort Wayne, Indiana, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131590BR/Contracts-Intern-Summer-2027-Fort-Wayne-IN",
@@ -2058,15 +2027,6 @@
     "location": "Greenlawn, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131581BR/Contracts-Intern-Summer-2027-Greenlawn-NY-Hybrid",
     "date_found": "2026-11-21",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027 New Hampshire",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131749BR/Contracts-Intern-Summer-2027-New-Hampshire",
-    "date_found": "2026-11-29",
     "disciplines": [],
     "category": "non-engineering"
   },
@@ -2234,15 +2194,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Facilities Project Management Intern Onsite Summer 2027",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/129504BR/Facilities-Project-Management-Intern-Onsite-Summer-2027",
-    "date_found": "2026-12-02",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Finance Intern III Summer 2027",
     "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/133152BR/Finance-Intern-III-Summer-2027",
@@ -2321,15 +2272,6 @@
     "date_found": "2026-11-06",
     "disciplines": [],
     "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "M S Engineering Intern Summer 2027",
-    "location": "Rockville, Maryland, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131309BR/M-S-Engineering-Intern-Summer-2027",
-    "date_found": "2026-10-23",
-    "disciplines": [],
-    "category": "engineering"
   },
   {
     "company": "BAE Systems",
@@ -2526,15 +2468,6 @@
     "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/127189BR/Software-Engineering-Intern-III-Summer-2027",
     "date_found": "2026-11-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Software Engineering Intern III Summer 2027 Onsite",
-    "location": "San Diego, California, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/129576BR/Software-Engineering-Intern-III-Summer-2027-Onsite",
-    "date_found": "2026-12-02",
     "disciplines": [],
     "category": "software"
   },
@@ -4398,15 +4331,6 @@
     "location": "Bohemia, New York, United States of America",
     "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5042961EXTERNALENGLOBAL/Digital-Systems-Engineering-Intern-Bohemia-NY-Summer-2027",
     "date_found": "2026-11-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "GE Aerospace",
-    "title": "Environmental Health Safety Intern Hooksett NH Summer 2027",
-    "location": "Hooksett, New Hampshire, United States of America",
-    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5041385EXTERNALENGLOBAL/Environmental-Health-Safety-Intern-Hooksett-NH-Summer-2027",
-    "date_found": "2026-11-29",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6290,6 +6214,15 @@
   },
   {
     "company": "L3Harris",
+    "title": "Intern, Mechanical Engineer",
+    "location": "Rockwall, TX",
+    "url": "https://careers.l3harris.com/en/job/rockwall/intern-mechanical-engineer/4832/104136249856",
+    "date_found": "2026-12-03",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "L3Harris",
     "title": "Manufacturing Engineering Intern",
     "location": "Camden, AR",
     "url": "https://careers.l3harris.com/en/job/camden/manufacturing-engineering-intern/4832/103527469264",
@@ -6341,15 +6274,6 @@
     "date_found": "2026-10-17",
     "disciplines": [],
     "category": "non-engineering"
-  },
-  {
-    "company": "L3Harris",
-    "title": "Software Engineering Intern",
-    "location": "Rochester, NY",
-    "url": "https://careers.l3harris.com/en/job/rochester/software-engineering-intern/4832/100436622672",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "software"
   },
   {
     "company": "L3Harris",
@@ -6407,19 +6331,10 @@
   },
   {
     "company": "Leidos",
-    "title": "Business Systems AI Intern",
-    "location": "6314 Remote/Teleworker US",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193770",
-    "date_found": "2026-10-02",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "Leidos",
-    "title": "Business Systems AI Intern",
-    "location": "6314 Remote/Teleworker US",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193769",
-    "date_found": "2026-10-07",
+    "title": "Aviation Software Engineer Intern",
+    "location": "Huntsville, AL",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1",
+    "date_found": "2026-12-03",
     "disciplines": [],
     "category": "software"
   },
@@ -6443,21 +6358,30 @@
   },
   {
     "company": "Leidos",
-    "title": "Data Engineer Intern",
-    "location": "Fort Belvoir, VA",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00196994",
-    "date_found": "2026-11-25",
+    "title": "Gas Consulting Intern",
+    "location": "3 Locations",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Baltimore-MD/Gas-Consulting-Intern_R-00198356",
+    "date_found": "2026-12-03",
     "disciplines": [],
-    "category": "software"
+    "category": "engineering"
   },
   {
     "company": "Leidos",
-    "title": "Electrical Design Engineering Intern",
-    "location": "Huntsville, AL",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electrical-Design-Engineering-Intern_R-00195400",
-    "date_found": "2026-11-25",
+    "title": "Gas Utilities Intern",
+    "location": "8 Locations",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Denver-CO/Gas-Utilities-Intern_R-00198340",
+    "date_found": "2026-12-03",
     "disciplines": [],
     "category": "engineering"
+  },
+  {
+    "company": "Leidos",
+    "title": "IT COOP/Disaster Recovery Specialist",
+    "location": "Odenton, MD",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Odenton-MD/IT-COOP-Disaster-Recovery-Specialist_R-00197776",
+    "date_found": "2026-12-03",
+    "disciplines": [],
+    "category": "software"
   },
   {
     "company": "Leidos",
@@ -6479,19 +6403,10 @@
   },
   {
     "company": "Leidos",
-    "title": "Missile Systems Engineer Intern",
-    "location": "Huntsville, AL",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00195265",
-    "date_found": "2026-11-25",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Leidos",
-    "title": "Network Engineering & Operations Intern",
-    "location": "Shiloh, IL",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Shiloh-IL/Network-Engineering---Operations-Intern_R-00197462",
-    "date_found": "2026-11-25",
+    "title": "Naval Architecture and Marine Engineering Intern",
+    "location": "Chesapeake, VA",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chesapeake-VA/Naval-Architecture-and-Marine-Engineering-Intern_R-00194266",
+    "date_found": "2026-12-03",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6507,9 +6422,27 @@
   {
     "company": "Leidos",
     "title": "Power Delivery Engineering Intern",
-    "location": "Greenville, SC",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Greenville-SC/Power-Delivery-Engineering-Intern_R-00196601",
-    "date_found": "2026-11-11",
+    "location": "Charlotte, NC",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Charlotte-NC/Power-Delivery-Engineering-Intern_R-00195881",
+    "date_found": "2026-12-03",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Leidos",
+    "title": "Power Delivery Engineering Intern",
+    "location": "Durham, NC",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Durham-NC/Power-Delivery-Engineering-Intern_R-00198282",
+    "date_found": "2026-12-03",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Leidos",
+    "title": "Power Generation Intern",
+    "location": "3 Locations",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Wilmington-NC/Power-Generation-Intern_R-00198355",
+    "date_found": "2026-12-03",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6524,18 +6457,27 @@
   },
   {
     "company": "Leidos",
-    "title": "Software Developer Intern",
-    "location": "Fort Belvoir, VA",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1",
-    "date_found": "2026-11-25",
+    "title": "Project Management Intern",
+    "location": "3 Locations",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Project-Management-Intern_R-00198141",
+    "date_found": "2026-12-03",
     "disciplines": [],
-    "category": "software"
+    "category": "non-engineering"
   },
   {
     "company": "Leidos",
-    "title": "Software Engineering Intern",
+    "title": "Signal Processing Intern",
     "location": "Arlington, VA",
-    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Software-Engineering-Intern_R-00197526",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Signal-Processing-Intern_R-00197554",
+    "date_found": "2026-12-03",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Leidos",
+    "title": "Software Developer Intern",
+    "location": "Fort Belvoir, VA",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1",
     "date_found": "2026-11-25",
     "disciplines": [],
     "category": "software"
@@ -6575,6 +6517,15 @@
     "date_found": "2026-10-08",
     "disciplines": [],
     "category": "software"
+  },
+  {
+    "company": "Leidos",
+    "title": "Technical Intern",
+    "location": "6314 Remote/Teleworker US",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198247",
+    "date_found": "2026-12-03",
+    "disciplines": [],
+    "category": "engineering"
   },
   {
     "company": "MIT Lincoln Laboratory",
@@ -6620,6 +6571,15 @@
     "date_found": "2026-09-18",
     "disciplines": [],
     "category": "non-engineering"
+  },
+  {
+    "company": "MIT Lincoln Laboratory",
+    "title": "Cyber Security Co-op (Winter/Spring 2027) - Group 11-10",
+    "location": "Lexington, MA, US",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Cyber-Security-Co-op-%28WinterSpring-2027%29-Group-11-10-MA-02420/1425058400/",
+    "date_found": "2026-12-03",
+    "disciplines": [],
+    "category": "software"
   },
   {
     "company": "MIT Lincoln Laboratory",
@@ -7228,8 +7188,8 @@
     "company": "MITRE",
     "title": "Communications Engineering Intern",
     "location": "Bedford, Massachusetts, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118100/Communications-Engineering-Intern",
-    "date_found": "2026-11-21",
+    "url": "https://careers.mitre.org/us/en/job/R117638/Communications-Engineering-Intern",
+    "date_found": "2026-10-08",
     "disciplines": [],
     "category": "engineering"
   },
@@ -7237,8 +7197,8 @@
     "company": "MITRE",
     "title": "Communications Engineering Intern",
     "location": "Bedford, Massachusetts, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R117638/Communications-Engineering-Intern",
-    "date_found": "2026-10-08",
+    "url": "https://careers.mitre.org/us/en/job/R118100/Communications-Engineering-Intern",
+    "date_found": "2026-11-21",
     "disciplines": [],
     "category": "engineering"
   },
@@ -7320,15 +7280,6 @@
     "location": "{{location}}",
     "url": "https://careers.mitre.org/us/en/job/R117593/Human-Centered-Engineer-Intern-User-Experience-Engineer-Intern",
     "date_found": "2026-10-23",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "MITRE",
-    "title": "Life Sciences Intern",
-    "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118091/Life-Sciences-Intern",
-    "date_found": "2026-11-24",
     "disciplines": [],
     "category": "engineering"
   },
@@ -7439,6 +7390,17 @@
     "date_found": "2026-10-29",
     "disciplines": [],
     "category": "non-engineering"
+  },
+  {
+    "company": "Metron",
+    "title": "Technical Summer Internship - Electrical Engineering & Applied Computing",
+    "location": "Portland, OR",
+    "url": "https://job-boards.greenhouse.io/metron/jobs/5316213007",
+    "date_found": "2026-12-03",
+    "disciplines": [
+      "Advanced Mathematics Applications"
+    ],
+    "category": "engineering"
   },
   {
     "company": "Michael Baker International",
@@ -10913,17 +10875,6 @@
   },
   {
     "company": "Rocket Lab",
-    "title": "Flight Software Intern Summer 2027",
-    "location": "Littleton, CO",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989722003",
-    "date_found": "2026-09-09",
-    "disciplines": [
-      "2600 Software"
-    ],
-    "category": "software"
-  },
-  {
-    "company": "Rocket Lab",
     "title": "Fluid Component Intern Summer 2027",
     "location": "Long Beach, CA",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990365003",
@@ -11024,17 +10975,6 @@
   {
     "company": "Rocket Lab",
     "title": "Manufacturing Engineering Intern Spring 2027",
-    "location": "Long Beach, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
-    "date_found": "2026-09-16",
-    "disciplines": [
-      "2420 USA Manufacturing Engineering"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Manufacturing Engineering Intern Spring 2027",
     "location": "Middle River, MD",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
     "date_found": "2026-09-16",
@@ -11045,12 +10985,12 @@
   },
   {
     "company": "Rocket Lab",
-    "title": "Manufacturing Engineering Intern Summer 2027",
-    "location": "Wallops Island, VA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
-    "date_found": "2026-09-17",
+    "title": "Manufacturing Engineering Intern Spring 2027",
+    "location": "Long Beach, CA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+    "date_found": "2026-09-16",
     "disciplines": [
-      "2248 Neutron - WDC Production"
+      "2420 USA Manufacturing Engineering"
     ],
     "category": "engineering"
   },
@@ -11078,12 +11018,12 @@
   },
   {
     "company": "Rocket Lab",
-    "title": "Mechanical Engineering Intern Summer 2027",
-    "location": "Silver Spring, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989904003",
-    "date_found": "2026-09-16",
+    "title": "Manufacturing Engineering Intern Summer 2027",
+    "location": "Wallops Island, VA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
+    "date_found": "2026-09-17",
     "disciplines": [
-      "5250 PRODUCTION"
+      "2248 Neutron - WDC Production"
     ],
     "category": "engineering"
   },
@@ -11095,6 +11035,17 @@
     "date_found": "2026-09-14",
     "disciplines": [
       "4015 USA Space Systems"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Rocket Lab",
+    "title": "Mechanical Engineering Intern Summer 2027",
+    "location": "Silver Spring, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989904003",
+    "date_found": "2026-09-16",
+    "disciplines": [
+      "5250 PRODUCTION"
     ],
     "category": "engineering"
   },
@@ -11189,8 +11140,8 @@
   {
     "company": "Rocket Lab",
     "title": "Security Analyst Intern Summer 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986963003",
+    "location": "Albuquerque, NM",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986874003",
     "date_found": "2026-09-16",
     "disciplines": [
       "3635 USA Security"
@@ -11200,8 +11151,8 @@
   {
     "company": "Rocket Lab",
     "title": "Security Analyst Intern Summer 2027",
-    "location": "Albuquerque, NM",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986874003",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986963003",
     "date_found": "2026-09-16",
     "disciplines": [
       "3635 USA Security"
@@ -11222,17 +11173,6 @@
   {
     "company": "Rocket Lab",
     "title": "Supply Chain Intern Spring 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
-    "date_found": "2026-09-17",
-    "disciplines": [
-      "2657 SC Sourcing"
-    ],
-    "category": "non-engineering"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Supply Chain Intern Spring 2027",
     "location": "Tucson, AZ",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
     "date_found": "2026-09-17",
@@ -11243,9 +11183,9 @@
   },
   {
     "company": "Rocket Lab",
-    "title": "Supply Chain Intern Summer 2027",
-    "location": "Long Beach, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
+    "title": "Supply Chain Intern Spring 2027",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
     "date_found": "2026-09-17",
     "disciplines": [
       "2657 SC Sourcing"
@@ -11260,6 +11200,17 @@
     "date_found": "2026-10-17",
     "disciplines": [
       "122 OS - Supply Chain"
+    ],
+    "category": "non-engineering"
+  },
+  {
+    "company": "Rocket Lab",
+    "title": "Supply Chain Intern Summer 2027",
+    "location": "Long Beach, CA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
+    "date_found": "2026-09-17",
+    "disciplines": [
+      "2657 SC Sourcing"
     ],
     "category": "non-engineering"
   },
@@ -11346,6 +11297,15 @@
     "date_found": "2026-09-17",
     "disciplines": [],
     "category": "engineering"
+  },
+  {
+    "company": "SAIC",
+    "title": "Finance Intern",
+    "location": "Reston, VA, United States",
+    "url": "https://jobs.saic.com/jobs/18539241-finance-intern",
+    "date_found": "2026-12-03",
+    "disciplines": [],
+    "category": "non-engineering"
   },
   {
     "company": "SambaNova Systems",
@@ -13574,17 +13534,6 @@
   {
     "company": "Two Six Technologies",
     "title": "Summer Research Intern",
-    "location": "Arlington, Virginia",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6228304004",
-    "date_found": "2026-10-28",
-    "disciplines": [
-      "Trusted Electronics & Effects (TE2)"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Two Six Technologies",
-    "title": "Summer Research Intern",
     "location": "Dayton, Ohio",
     "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6239627004",
     "date_found": "2026-11-05",
@@ -13601,6 +13550,17 @@
     "date_found": "2026-11-03",
     "disciplines": [
       "TE2 Trusted Electronics - Secure Comms"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Two Six Technologies",
+    "title": "Summer Research Intern",
+    "location": "Arlington, Virginia",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6228304004",
+    "date_found": "2026-10-28",
+    "disciplines": [
+      "Trusted Electronics & Effects (TE2)"
     ],
     "category": "engineering"
   },
