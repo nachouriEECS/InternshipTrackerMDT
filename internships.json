@@ -1,104 +1,5 @@
 [
   {
-    "company": "AAR Corp",
-    "title": "Accounting Intern",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/accounting-intern/F305008E86444E8384A0840933544DBF/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Finance Intern Corporate",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/finance-intern-corporate/87F1B66844874D92BA8232D7E5297812/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Human Resources Intern",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/human-resources-intern/5EB338757B214F908C91530E09ABC82A/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Intern Bd",
-    "location": "Grand Prairie, TX",
-    "url": "https://aarcorp.dejobs.org/grand-prairie-tx/intern-bd/8AFB0CC2651C41FC9D56DCF5347BFB5E/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Marketing Intern",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/marketing-intern/B527405E3F6F4B5F8B8ACB7C6CDBECB2/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Procurement Intern",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/procurement-intern/DD20334BE9DD4C1195B548CE338DF93C/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Product Line Intern Business General Aviation",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/product-line-intern-business-general-aviation/1C629C152B284FBFB908F225709A01C6/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Product Line Intern Electronics",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/product-line-intern-electronics/C03173B4895C4F359B966C0BC8DA3636/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Product Line Intern Parts Supply",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/product-line-intern-parts-supply/B610DE7F8EBD471E83036DE0B6C265AB/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Product Line Rep Intern Commercial Distribution",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/product-line-rep-intern-commercial-distribution/AFDB6E2E7E2E456DBE4C93356162AF56/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AAR Corp",
-    "title": "Product Line Representative Intern Defense Distribution",
-    "location": "Chicago, IL",
-    "url": "https://aarcorp.dejobs.org/chicago-il/product-line-representative-intern-defense-distribution/B988659819EA40BFBE23771046EBEB9D/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
     "company": "AEVEX Aerospace",
     "title": "Naval Architecture Intern",
     "location": "Baltimore, Maryland, United States",
@@ -107,186 +8,6 @@
     "disciplines": [
       "Maritime Systems "
     ],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Application Developeranalyst Intern",
-    "location": "Virtual, USA",
-    "url": "https://asrcfederal.dejobs.org/virtual-usa/application-developeranalyst-intern/17CFAC6B9CD5489492869087977155D5/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Business Systems Development Data Integration Intern",
-    "location": "Aberdeen Proving Ground, MD",
-    "url": "https://asrcfederal.dejobs.org/aberdeen-proving-ground-md/business-systems-development-data-integration-intern/89CAF1AE2EF945F89FBAF1E9F81EED5A/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Data Analyst Intern",
-    "location": "Moorestown, NJ",
-    "url": "https://asrcfederal.dejobs.org/moorestown-nj/data-analyst-intern/9DEB9AEBE88A4A719E9D269AAC040F04/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Data Scientist Data Analyst Intern",
-    "location": "Virtual, USA",
-    "url": "https://asrcfederal.dejobs.org/virtual-usa/data-scientist-data-analyst-intern/40696B90210E49DC9DFA4D4500DA1892/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Electrical Engineering Intern",
-    "location": "Saint Paul, MN",
-    "url": "https://asrcfederal.dejobs.org/saint-paul-mn/electrical-engineering-intern/5B7D991F8D8A4A01B6139A930872EC8E/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Electrical Engineering Intern",
-    "location": "Grantsburg, WI",
-    "url": "https://asrcfederal.dejobs.org/grantsburg-wi/electrical-engineering-intern/02CABB3FBAEF479EB868EE73FDD09C06/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Electrical Engineering Intern",
-    "location": "Minneapolis, MN",
-    "url": "https://asrcfederal.dejobs.org/minneapolis-mn/electrical-engineering-intern/201DA140A90244CDA86A2F14F00A72D9/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Engineering And Facilities Support Intern",
-    "location": "Albuquerque, NM",
-    "url": "https://asrcfederal.dejobs.org/albuquerque-nm/engineering-and-facilities-support-intern/AE159F941718465B87B1F5C30A45DA9B/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Engineering Intern",
-    "location": "Merritt Island, FL",
-    "url": "https://asrcfederal.dejobs.org/merritt-island-fl/engineering-intern/DC732D27C2AC4B26A99889593362982A/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Knowledge Management Intern",
-    "location": "Aberdeen Proving Ground, MD",
-    "url": "https://asrcfederal.dejobs.org/aberdeen-proving-ground-md/knowledge-management-intern/715331ADF57345DA9E0CE885E577C12C/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Mechanical Engineering Intern",
-    "location": "Grantsburg, WI",
-    "url": "https://asrcfederal.dejobs.org/grantsburg-wi/mechanical-engineering-intern/2F3D981299F444D3A14BBD62C2D2A25C/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Network Security Intern",
-    "location": "Colorado Springs, CO",
-    "url": "https://asrcfederal.dejobs.org/colorado-springs-co/network-security-intern/0E0E85A42F844FF2A7A82C39E50FFF01/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Power Bi Intern",
-    "location": "Alexandria, VA",
-    "url": "https://asrcfederal.dejobs.org/alexandria-va/power-bi-intern/F708095609F44F07BE7B2E258F52921D/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Project Management Intern",
-    "location": "Moorestown, NJ",
-    "url": "https://asrcfederal.dejobs.org/moorestown-nj/project-management-intern/3D2F28C3ECAB40AD8300FF5AFDD01A24/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Software Developer Intern",
-    "location": "Columbia, MD",
-    "url": "https://asrcfederal.dejobs.org/columbia-md/software-developer-intern/292D3BF8D09442C39DA4849B0683CEE4/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Software Developer Intern",
-    "location": "Reston, VA",
-    "url": "https://asrcfederal.dejobs.org/reston-va/software-developer-intern/4FF658C3E12143EDB7A8D0BDD8634A9C/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Software Developer Intern",
-    "location": "Virtual, USA",
-    "url": "https://asrcfederal.dejobs.org/virtual-usa/software-developer-intern/5B9C23CB2C1142ECB458313006B736D0/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Software Developer Intern",
-    "location": "Moorestown, NJ",
-    "url": "https://asrcfederal.dejobs.org/moorestown-nj/software-developer-intern/EDAA2B9E1F17476197CA86AC8E18C8CC/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Software Development Data Applications Intern",
-    "location": "Aberdeen Proving Ground, MD",
-    "url": "https://asrcfederal.dejobs.org/aberdeen-proving-ground-md/software-development-data-applications-intern/15A8B0BE8AFE4547A5B1FD2682F4F8D6/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "ASRC Federal",
-    "title": "Super Intelligence Engineering Intern",
-    "location": "Aberdeen Proving Ground, MD",
-    "url": "https://asrcfederal.dejobs.org/aberdeen-proving-ground-md/super-intelligence-engineering-intern/DC186BFE5C7346E4B2B6080D47A607F9/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
     "category": "engineering"
   },
   {
@@ -391,15 +112,6 @@
   {
     "company": "ATI",
     "title": "Summer 2027 Intern Process Controls and Automation",
-    "location": "Monaca,Pennsylvania,United States",
-    "url": "https://careers.atimaterials.com/us/en/job/26-3436/Summer-2027-Intern-Process-Controls-and-Automation",
-    "date_found": "2026-10-17",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ATI",
-    "title": "Summer 2027 Intern Process Controls and Automation",
     "location": "Vandergrift,Pennsylvania,United States",
     "url": "https://careers.atimaterials.com/us/en/job/26-3437/Summer-2027-Intern-Process-Controls-and-Automation",
     "date_found": "2026-10-17",
@@ -418,8 +130,8 @@
   {
     "company": "ATI",
     "title": "Summer 2027 Intern Process Controls and Automation",
-    "location": "Brackenridge,Pennsylvania,United States",
-    "url": "https://careers.atimaterials.com/us/en/job/26-3434/Summer-2027-Intern-Process-Controls-and-Automation",
+    "location": "Monaca,Pennsylvania,United States",
+    "url": "https://careers.atimaterials.com/us/en/job/26-3436/Summer-2027-Intern-Process-Controls-and-Automation",
     "date_found": "2026-10-17",
     "disciplines": [],
     "category": "engineering"
@@ -429,6 +141,15 @@
     "title": "Summer 2027 Intern Process Controls and Automation",
     "location": "Vandergrift,Pennsylvania,United States",
     "url": "https://careers.atimaterials.com/us/en/job/26-3439/Summer-2027-Intern-Process-Controls-and-Automation",
+    "date_found": "2026-10-17",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "ATI",
+    "title": "Summer 2027 Intern Process Controls and Automation",
+    "location": "Brackenridge,Pennsylvania,United States",
+    "url": "https://careers.atimaterials.com/us/en/job/26-3434/Summer-2027-Intern-Process-Controls-and-Automation",
     "date_found": "2026-10-17",
     "disciplines": [],
     "category": "engineering"
@@ -2166,6 +1887,15 @@
   },
   {
     "company": "BAE Systems",
+    "title": "Continuous Improvement Engineering Intern III Summer 2027 Merrimac NH",
+    "location": "Merrimack, New Hampshire, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/131045BR/Continuous-Improvement-Engineering-Intern-III-Summer-2027-Merrimac-NH",
+    "date_found": "2026-12-14",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "BAE Systems",
     "title": "Contracts Intern III Summer 2027 Austin TX",
     "location": "Austin, Texas, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131846BR/Contracts-Intern-III-Summer-2027-Austin-TX",
@@ -2178,15 +1908,6 @@
     "title": "Contracts Intern Summer 2027 Cedar Rapids IA",
     "location": "Cedar Rapids, Iowa, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131487BR/Contracts-Intern-Summer-2027-Cedar-Rapids-IA",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027 Endicott NY Hybrid",
-    "location": "Endicott, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131991BR/Contracts-Intern-Summer-2027-Endicott-NY-Hybrid",
     "date_found": "2026-12-13",
     "disciplines": [],
     "category": "non-engineering"
@@ -2206,15 +1927,6 @@
     "location": "Greenlawn, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131581BR/Contracts-Intern-Summer-2027-Greenlawn-NY-Hybrid",
     "date_found": "2026-12-09",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027 New Hampshire",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131749BR/Contracts-Intern-Summer-2027-New-Hampshire",
-    "date_found": "2026-12-13",
     "disciplines": [],
     "category": "non-engineering"
   },
@@ -2242,15 +1954,6 @@
     "location": "Cedar Rapids, Iowa, United States",
     "url": "https://jobs.baesystems.com/global/en/job/132343BR/ECAD-Designer-Internship-Winter-Spring-2027",
     "date_found": "2026-11-05",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Eclipse RF Business and Site Operations Intern Co op Spring 2027",
-    "location": "Dallas, Texas, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/133059BR/Eclipse-RF-Business-and-Site-Operations-Intern-Co-op-Spring-2027",
-    "date_found": "2026-12-13",
     "disciplines": [],
     "category": "engineering"
   },
@@ -2311,18 +2014,18 @@
   {
     "company": "BAE Systems",
     "title": "Electronic Systems Finance Intern III Summer 2027 Hybrid",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/130393BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
-    "date_found": "2026-12-01",
+    "location": "Endicott, New York, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129132BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
+    "date_found": "2026-12-12",
     "disciplines": [],
     "category": "engineering"
   },
   {
     "company": "BAE Systems",
     "title": "Electronic Systems Finance Intern III Summer 2027 Hybrid",
-    "location": "Endicott, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/129132BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
-    "date_found": "2026-12-12",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/130393BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
+    "date_found": "2026-12-01",
     "disciplines": [],
     "category": "engineering"
   },
@@ -2472,6 +2175,15 @@
   },
   {
     "company": "BAE Systems",
+    "title": "Logistics Intern III Onsite",
+    "location": "Austin, Texas, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129220BR/Logistics-Intern-III-Onsite",
+    "date_found": "2026-12-14",
+    "disciplines": [],
+    "category": "non-engineering"
+  },
+  {
+    "company": "BAE Systems",
     "title": "MCAD Designer Internship Winter Spring 2027",
     "location": "Cedar Rapids, Iowa, United States",
     "url": "https://jobs.baesystems.com/global/en/job/132349BR/MCAD-Designer-Internship-Winter-Spring-2027",
@@ -2494,15 +2206,6 @@
     "location": "Greenlawn, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131949BR/Manufacturing-Engineering-Intern-III-Summer-2027-Greenlawn-NY",
     "date_found": "2026-12-03",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Manufacturing Industrial Engineering Intern Summer 2027",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132826BR/Manufacturing-Industrial-Engineering-Intern-Summer-2027",
-    "date_found": "2026-12-13",
     "disciplines": [],
     "category": "engineering"
   },
@@ -2688,15 +2391,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Software Engineering Intern IV Summer 2027 Onsite",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/128055BR/Software-Engineering-Intern-IV-Summer-2027-Onsite",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Supply Chain Intern II Summer 2027",
     "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131676BR/Supply-Chain-Intern-II-Summer-2027",
@@ -2710,6 +2404,15 @@
     "location": "Greenlawn, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131953BR/Supply-Chain-Intern-III-Summer-2027-Greenlawn-NY",
     "date_found": "2026-12-13",
+    "disciplines": [],
+    "category": "non-engineering"
+  },
+  {
+    "company": "BAE Systems",
+    "title": "Supply Chain Intern III Summer 2027 Onsite",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/130711BR/Supply-Chain-Intern-III-Summer-2027-Onsite",
+    "date_found": "2026-12-14",
     "disciplines": [],
     "category": "non-engineering"
   },
@@ -8741,15 +8444,6 @@
   },
   {
     "company": "Parsons",
-    "title": "Data Science Intern (Summer 2027)",
-    "location": "Huntsville, Alabama",
-    "url": "https://jobs.parsons.com/jobs/data-science-intern-summer-2027-huntsville-r-189304-jobs--internship-program--",
-    "date_found": "2026-12-09",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "Parsons",
     "title": "Drainage Engineering Intern - Spring/Summer 2027",
     "location": "Sandy Springs, Georgia",
     "url": "https://jobs.parsons.com/jobs/drainage-engineering-intern-spring-summer-2027-sandy-springs-r-185609-jobs--internship-program--",
@@ -8808,15 +8502,6 @@
     "location": "Pasadena, California",
     "url": "https://jobs.parsons.com/jobs/i-c-engineering-intern-pasadena-r-187609-jobs--internship-program--",
     "date_found": "2026-11-10",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Parsons",
-    "title": "Missile Guidance &amp; Control Systems Intern (Summer 2027)",
-    "location": "Huntsville, Alabama",
-    "url": "https://jobs.parsons.com/jobs/missile-guidance-control-systems-intern-summer-2027-huntsville-r-189305-jobs--internship-program--",
-    "date_found": "2026-12-09",
     "disciplines": [],
     "category": "engineering"
   },
@@ -10752,17 +10437,6 @@
   {
     "company": "Rocket Lab",
     "title": "Ground Systems Engineering Intern Spring 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
-    "date_found": "2026-11-03",
-    "disciplines": [
-      "2261 SSC Manufacturing Engineering"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Ground Systems Engineering Intern Spring 2027",
     "location": "Stennis Space Center, MS",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007204003",
     "date_found": "2026-10-13",
@@ -10773,9 +10447,9 @@
   },
   {
     "company": "Rocket Lab",
-    "title": "Ground Systems Engineering Intern Summer 2027",
+    "title": "Ground Systems Engineering Intern Spring 2027",
     "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
     "date_found": "2026-11-03",
     "disciplines": [
       "2261 SSC Manufacturing Engineering"
@@ -10795,6 +10469,17 @@
   },
   {
     "company": "Rocket Lab",
+    "title": "Ground Systems Engineering Intern Summer 2027",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
+    "date_found": "2026-11-03",
+    "disciplines": [
+      "2261 SSC Manufacturing Engineering"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Rocket Lab",
     "title": "Indirect Procurement Intern Summer 2027",
     "location": "Long Beach, CA",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989063003",
@@ -10803,17 +10488,6 @@
       "2652 USA Supply Chain"
     ],
     "category": "non-engineering"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Manufacturing Engineering Intern Spring 2027",
-    "location": "Long Beach, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
-    "date_found": "2026-09-16",
-    "disciplines": [
-      "2420 USA Manufacturing Engineering"
-    ],
-    "category": "engineering"
   },
   {
     "company": "Rocket Lab",
@@ -10828,12 +10502,23 @@
   },
   {
     "company": "Rocket Lab",
-    "title": "Manufacturing Engineering Intern Summer 2027",
-    "location": "Wallops Island, VA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
-    "date_found": "2026-09-17",
+    "title": "Manufacturing Engineering Intern Spring 2027",
+    "location": "Long Beach, CA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+    "date_found": "2026-09-16",
     "disciplines": [
-      "2248 Neutron - WDC Production"
+      "2420 USA Manufacturing Engineering"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Rocket Lab",
+    "title": "Manufacturing Engineering Intern Summer 2027",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
+    "date_found": "2026-09-16",
+    "disciplines": [
+      "2261 SSC Manufacturing Engineering"
     ],
     "category": "engineering"
   },
@@ -10851,11 +10536,11 @@
   {
     "company": "Rocket Lab",
     "title": "Manufacturing Engineering Intern Summer 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
-    "date_found": "2026-09-16",
+    "location": "Wallops Island, VA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
+    "date_found": "2026-09-17",
     "disciplines": [
-      "2261 SSC Manufacturing Engineering"
+      "2248 Neutron - WDC Production"
     ],
     "category": "engineering"
   },
@@ -10972,17 +10657,6 @@
   {
     "company": "Rocket Lab",
     "title": "Supply Chain Intern Spring 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
-    "date_found": "2026-09-17",
-    "disciplines": [
-      "2657 SC Sourcing"
-    ],
-    "category": "non-engineering"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Supply Chain Intern Spring 2027",
     "location": "Tucson, AZ",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
     "date_found": "2026-09-17",
@@ -10993,12 +10667,23 @@
   },
   {
     "company": "Rocket Lab",
-    "title": "Supply Chain Intern Summer 2027",
-    "location": "Silver Spring, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
-    "date_found": "2026-10-17",
+    "title": "Supply Chain Intern Spring 2027",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
+    "date_found": "2026-09-17",
     "disciplines": [
-      "122 OS - Supply Chain"
+      "2657 SC Sourcing"
+    ],
+    "category": "non-engineering"
+  },
+  {
+    "company": "Rocket Lab",
+    "title": "Supply Chain Intern Summer 2027",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+    "date_found": "2026-09-17",
+    "disciplines": [
+      "2652 USA Supply Chain"
     ],
     "category": "non-engineering"
   },
@@ -11016,13 +10701,24 @@
   {
     "company": "Rocket Lab",
     "title": "Supply Chain Intern Summer 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
-    "date_found": "2026-09-17",
+    "location": "Silver Spring, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
+    "date_found": "2026-10-17",
     "disciplines": [
-      "2652 USA Supply Chain"
+      "122 OS - Supply Chain"
     ],
     "category": "non-engineering"
+  },
+  {
+    "company": "Rocket Lab",
+    "title": "Systems Engineering Intern Summer 2027",
+    "location": "Tucson, AZ",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+    "date_found": "2026-09-17",
+    "disciplines": [
+      "106 OS - Design Engineering"
+    ],
+    "category": "engineering"
   },
   {
     "company": "Rocket Lab",
@@ -11043,17 +10739,6 @@
     "date_found": "2026-09-17",
     "disciplines": [
       "4015 USA Space Systems"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Systems Engineering Intern Summer 2027",
-    "location": "Tucson, AZ",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
-    "date_found": "2026-09-17",
-    "disciplines": [
-      "106 OS - Design Engineering"
     ],
     "category": "engineering"
   },
@@ -12294,96 +11979,6 @@
     "category": "software"
   },
   {
-    "company": "Teledyne Technologies",
-    "title": "Eadsim Mbse Intern Summer 2027",
-    "location": "Huntsville, AL",
-    "url": "https://teledynecareers.dejobs.org/huntsville-al/eadsim-mbse-intern-summer-2027/7CF894007D9B41E7BC14B8E013FF4AF2/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Teledyne Technologies",
-    "title": "Eadsim Software Engineering Intern Summer 2027",
-    "location": "Huntsville, AL",
-    "url": "https://teledynecareers.dejobs.org/huntsville-al/eadsim-software-engineering-intern-summer-2027/B717737398204C07A8922A0C16ABF3D4/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "Teledyne Technologies",
-    "title": "Manufacturing Engineering Intern",
-    "location": "Miamisburg, OH",
-    "url": "https://teledynecareers.dejobs.org/miamisburg-oh/manufacturing-engineering-intern/A06582EAA49A477D9FEE32B00AAA3188/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Teledyne Technologies",
-    "title": "Mechanical Engineering Intern Cw",
-    "location": "Wilsonville, OR",
-    "url": "https://teledynecareers.dejobs.org/wilsonville-or/mechanical-engineering-intern-cw/579DCEFCB18147C8B935BCAD65F1E493/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Teledyne Technologies",
-    "title": "Nhrc Software Engineering Internship Summer 2027",
-    "location": "Huntsville, AL",
-    "url": "https://teledynecareers.dejobs.org/huntsville-al/nhrc-software-engineering-internship-summer-2027/4E7AAE080AE54401BE4B672324E28463/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "Teledyne Technologies",
-    "title": "Nhrc Software Engineering Internship Summer 2027",
-    "location": "Huntsville, AL",
-    "url": "https://teledynecareers.dejobs.org/huntsville-al/nhrc-software-engineering-internship-summer-2027/DCA85751AC384A7B86E47C4756A4917D/job/",
-    "date_found": "2026-12-13",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "Textron",
-    "title": "2026 Fall Co Op Hr Piney Flats Tn",
-    "location": "Piney Flats, TN",
-    "url": "https://careers.textron.com/piney-flats-tn/2026-fall-co-op-hr-piney-flats-tn/809922FAB86D420F9CBCBCE6EAD8C699/job/",
-    "date_found": "2026-05-17",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Co Op Electrical Engineer Uncrewed Land Air Hunt Valley Md",
-    "location": "Hunt Valley, MD",
-    "url": "https://careers.textron.com/hunt-valley-md/2027-co-op-electrical-engineer-uncrewed-land-air-hunt-valley-md/9C21A8F14D98482BBF67C9B275375A2B/job/",
-    "date_found": "2026-09-06",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Co Op Software Engineer Uncrewed Land Air Hunt Valley Md",
-    "location": "Hunt Valley, MD",
-    "url": "https://careers.textron.com/hunt-valley-md/2027-co-op-software-engineer-uncrewed-land-air-hunt-valley-md/F01ABC9EFADD4C99A40101F327F6FA20/job/",
-    "date_found": "2026-09-06",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Intern Autonomy Engineer Air Systems Hunt Valley Md",
-    "location": "Hunt Valley, MD",
-    "url": "https://careers.textron.com/hunt-valley-md/2027-intern-autonomy-engineer-air-systems-hunt-valley-md/FCC1E345DEED432092F0ABC8D7CD7A99/job/",
-    "date_found": "2026-09-06",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
     "company": "Textron",
     "title": "2027 Intern Ehs Williamsport Pa",
     "location": "Williamsport, PA",
@@ -12403,15 +11998,6 @@
   },
   {
     "company": "Textron",
-    "title": "2027 Intern Financial Analyst Hunt Valley Md Sea Systems",
-    "location": "Hunt Valley, MD",
-    "url": "https://careers.textron.com/hunt-valley-md/2027-intern-financial-analyst-hunt-valley-md-sea-systems/76730297EDBB4411A934333B4FFCCBA7/job/",
-    "date_found": "2026-09-06",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "Textron",
     "title": "2027 Intern Industrial Software Engineer Lycoming Williamsport Pa",
     "location": "Williamsport, PA",
     "url": "https://careers.textron.com/williamsport-pa/2027-intern-industrial-software-engineer-lycoming-williamsport-pa/0313835ED577438397D7EEA44E0B3F65/job/",
@@ -12427,15 +12013,6 @@
     "date_found": "2026-09-06",
     "disciplines": [],
     "category": "software"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Intern Intellectual Property Hunt Valley Md",
-    "location": "Hunt Valley, MD",
-    "url": "https://careers.textron.com/hunt-valley-md/2027-intern-intellectual-property-hunt-valley-md/EE877AC6B347405E8892C1F8E436D820/job/",
-    "date_found": "2026-09-06",
-    "disciplines": [],
-    "category": "engineering"
   },
   {
     "company": "Textron",
@@ -12466,6 +12043,15 @@
   },
   {
     "company": "Textron",
+    "title": "2027 Intern Program Master Scheduler Wilmington Ma",
+    "location": "Wilmington, MA",
+    "url": "https://careers.textron.com/wilmington-ma/2027-intern-program-master-scheduler-wilmington-ma/1F65B53C01224088BD6B54A2CA253EB4/job/",
+    "date_found": "2026-12-14",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Textron",
     "title": "2027 Intern Project Controls Schedulingevm Hunt Valley Md",
     "location": "Hunt Valley, MD",
     "url": "https://careers.textron.com/hunt-valley-md/2027-intern-project-controls-schedulingevm-hunt-valley-md/6880CD255F174FCC8039744668E2545D/job/",
@@ -12479,15 +12065,6 @@
     "location": "Hunt Valley, MD",
     "url": "https://careers.textron.com/hunt-valley-md/2027-intern-software-engineer-electronic-systems-hunt-valley-md/3B34A4E98D3D4EF490A17870488B3E2E/job/",
     "date_found": "2026-11-22",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Intern Software Engineer Howe Howe Waterboro Me",
-    "location": "Waterboro, ME",
-    "url": "https://careers.textron.com/waterboro-me/2027-intern-software-engineer-howe-howe-waterboro-me/D9D0BDF892CC433E95EE640F3CBF1E13/job/",
-    "date_found": "2026-09-13",
     "disciplines": [],
     "category": "software"
   },
@@ -12520,15 +12097,6 @@
   },
   {
     "company": "Textron",
-    "title": "2027 Internship Sales Troy Mi",
-    "location": "Troy, MI",
-    "url": "https://careers.textron.com/troy-mi/2027-internship-sales-troy-mi/F946EF3F15CE488E8DFFEC7AE893FA2B/job/",
-    "date_found": "2026-09-06",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "Textron",
     "title": "2027 Internship Strategic Logistics Troy Mi",
     "location": "Troy, MI",
     "url": "https://careers.textron.com/troy-mi/2027-internship-strategic-logistics-troy-mi/F64DEF2828EA4441AA712D74394044D7/job/",
@@ -12556,114 +12124,6 @@
   },
   {
     "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Wichita, KS",
-    "url": "https://careers.textron.com/wichita-ks/2027-summer-ap-internship-various-locations/0FD72EAC508D4C56AE61D5A72F7A6BCA/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Indianapolis, IN",
-    "url": "https://careers.textron.com/indianapolis-in/2027-summer-ap-internship-various-locations/1DA2C911715F46D9878ED68FAC7CEF5F/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Sacramento, CA",
-    "url": "https://careers.textron.com/sacramento-ca/2027-summer-ap-internship-various-locations/302FCD3F7CC64681B4581E77D05E788F/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Houston, TX",
-    "url": "https://careers.textron.com/houston-tx/2027-summer-ap-internship-various-locations/5EC261EC9003450CB42FFAD65138881D/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Greensboro, NC",
-    "url": "https://careers.textron.com/greensboro-nc/2027-summer-ap-internship-various-locations/91AC44018610493D88A43E5EF41BFC0D/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Mesa, AZ",
-    "url": "https://careers.textron.com/mesa-az/2027-summer-ap-internship-various-locations/9E8B6A907A084947816E005DD9ECF642/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Orlando, FL",
-    "url": "https://careers.textron.com/orlando-fl/2027-summer-ap-internship-various-locations/A4EB8C0D19B443E293A00E63EBEDDD7D/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "San Antonio, TX",
-    "url": "https://careers.textron.com/san-antonio-tx/2027-summer-ap-internship-various-locations/CA5FEA585791453C94C62638C15D356D/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Tampa, FL",
-    "url": "https://careers.textron.com/tampa-fl/2027-summer-ap-internship-various-locations/D4393F16017B4FA8B2CC73C3D6D6145D/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Milwaukee, WI",
-    "url": "https://careers.textron.com/milwaukee-wi/2027-summer-ap-internship-various-locations/D8E71CAB14404B0885D1064DA5EE09D9/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Summer Ap Internship Various Locations",
-    "location": "Newburgh, NY",
-    "url": "https://careers.textron.com/newburgh-ny/2027-summer-ap-internship-various-locations/EAD55A54C8DA423F8572D64AE296B1CB/job/",
-    "date_found": "2026-11-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Talent Development Talent Management Internship",
-    "location": "Providence, RI",
-    "url": "https://careers.textron.com/providence-ri/2027-talent-development-talent-management-internship/848860DEAA95428189FF120E6BCA1D3C/job/",
-    "date_found": "2026-11-01",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "Textron",
     "title": "Cwc Quality Engineering Co Op",
     "location": "Muskegon, MI",
     "url": "https://careers.textron.com/muskegon-mi/cwc-quality-engineering-co-op/813905CD78D34FFD8362E8BC492E3F79/job/",
@@ -12673,10 +12133,28 @@
   },
   {
     "company": "Textron",
+    "title": "Fall 2027 Co Op Software Engineer Uncrewed Land Air Hunt Valley Md",
+    "location": "Hunt Valley, MD",
+    "url": "https://careers.textron.com/hunt-valley-md/fall-2027-co-op-software-engineer-uncrewed-land-air-hunt-valley-md/F01ABC9EFADD4C99A40101F327F6FA20/job/",
+    "date_found": "2026-12-14",
+    "disciplines": [],
+    "category": "software"
+  },
+  {
+    "company": "Textron",
     "title": "Grinder Production Machinist Intern 3Rd Shift Dsc",
     "location": "Fort Worth, TX",
     "url": "https://careers.textron.com/fort-worth-tx/grinder-production-machinist-intern-3rd-shift-dsc/4F9B0E2FD0494D5CA9451522B83D00D3/job/",
     "date_found": "2026-07-26",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Textron",
+    "title": "Heat Treater Specialist Machinist Intern Dsc 3Rd Shift",
+    "location": "Fort Worth, TX",
+    "url": "https://careers.textron.com/fort-worth-tx/heat-treater-specialist-machinist-intern-dsc-3rd-shift/77D479D10C3A4DC7AA85EAA883450B5C/job/",
+    "date_found": "2026-12-14",
     "disciplines": [],
     "category": "engineering"
   },
@@ -12694,15 +12172,6 @@
     "title": "Spring 2027 Co Op Mechanical Engineer Uncrewed Land Air Hunt Valley Md",
     "location": "Hunt Valley, MD",
     "url": "https://careers.textron.com/hunt-valley-md/spring-2027-co-op-mechanical-engineer-uncrewed-land-air-hunt-valley-md/2C8B5233679F469FB0EF53CA6D73866C/job/",
-    "date_found": "2026-11-22",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "Spring Co Op Customer Support Engineer Quality Assurance",
-    "location": "Wichita, KS",
-    "url": "https://careers.textron.com/wichita-ks/spring-co-op-customer-support-engineer-quality-assurance/0CE12B1BA0FC4FE0B70AA81F3FACDAAD/job/",
     "date_found": "2026-11-22",
     "disciplines": [],
     "category": "engineering"
