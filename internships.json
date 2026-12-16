@@ -121,6 +121,15 @@
   {
     "company": "ATI",
     "title": "Summer 2027 Intern Process Controls and Automation",
+    "location": "Monaca,Pennsylvania,United States",
+    "url": "https://careers.atimaterials.com/us/en/job/26-3436/Summer-2027-Intern-Process-Controls-and-Automation",
+    "date_found": "2026-10-17",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "ATI",
+    "title": "Summer 2027 Intern Process Controls and Automation",
     "location": "Vandergrift,Pennsylvania,United States",
     "url": "https://careers.atimaterials.com/us/en/job/26-3437/Summer-2027-Intern-Process-Controls-and-Automation",
     "date_found": "2026-10-17",
@@ -139,8 +148,8 @@
   {
     "company": "ATI",
     "title": "Summer 2027 Intern Process Controls and Automation",
-    "location": "Monaca,Pennsylvania,United States",
-    "url": "https://careers.atimaterials.com/us/en/job/26-3436/Summer-2027-Intern-Process-Controls-and-Automation",
+    "location": "Brackenridge,Pennsylvania,United States",
+    "url": "https://careers.atimaterials.com/us/en/job/26-3434/Summer-2027-Intern-Process-Controls-and-Automation",
     "date_found": "2026-10-17",
     "disciplines": [],
     "category": "engineering"
@@ -150,15 +159,6 @@
     "title": "Summer 2027 Intern Process Controls and Automation",
     "location": "Vandergrift,Pennsylvania,United States",
     "url": "https://careers.atimaterials.com/us/en/job/26-3439/Summer-2027-Intern-Process-Controls-and-Automation",
-    "date_found": "2026-10-17",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ATI",
-    "title": "Summer 2027 Intern Process Controls and Automation",
-    "location": "Brackenridge,Pennsylvania,United States",
-    "url": "https://careers.atimaterials.com/us/en/job/26-3434/Summer-2027-Intern-Process-Controls-and-Automation",
     "date_found": "2026-10-17",
     "disciplines": [],
     "category": "engineering"
@@ -1094,6 +1094,17 @@
   },
   {
     "company": "Anduril",
+    "title": "2027 Product Sourcing Engineer Intern",
+    "location": "Bellevue, Washington, United States; Costa Mesa, California, United States",
+    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Hardware Operations : Supply Chain : Program Management"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Anduril",
     "title": "2027 Quality & Test Engineer Intern",
     "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
     "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007",
@@ -1122,6 +1133,17 @@
     "date_found": "2026-06-11",
     "disciplines": [
       "Software"
+    ],
+    "category": "software"
+  },
+  {
+    "company": "Anduril",
+    "title": "2027 Software Engineer Intern - Connected Warfare",
+    "location": "Washington, District of Columbia, United States",
+    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Connected Warfare : Mission Command Engineering : Mission Software Engineering"
     ],
     "category": "software"
   },
@@ -1212,17 +1234,6 @@
       "Maritime & Maneuver Dominance : Undersea Reconnaissance & Strike - Engineering & Operations : Software Engineering"
     ],
     "category": "software"
-  },
-  {
-    "company": "Anduril",
-    "title": "Winter 2027 Systems Engineer Co-op",
-    "location": "Quincy, Massachusetts, United States",
-    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
-    "date_found": "2026-09-15",
-    "disciplines": [
-      "Maritime & Maneuver Dominance "
-    ],
-    "category": "engineering"
   },
   {
     "company": "Anduril",
@@ -1874,15 +1885,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027 Cedar Rapids IA",
-    "location": "Cedar Rapids, Iowa, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131487BR/Contracts-Intern-Summer-2027-Cedar-Rapids-IA",
-    "date_found": "2026-12-15",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Contracts Intern Summer 2027 Endicott NY Hybrid",
     "location": "Endicott, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131991BR/Contracts-Intern-Summer-2027-Endicott-NY-Hybrid",
@@ -2069,15 +2071,6 @@
     "date_found": "2026-12-10",
     "disciplines": [],
     "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Facilities Project Management Intern III Onsite Summer 2027",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/130468BR/Facilities-Project-Management-Intern-III-Onsite-Summer-2027",
-    "date_found": "2026-12-15",
-    "disciplines": [],
-    "category": "non-engineering"
   },
   {
     "company": "BAE Systems",
@@ -2378,6 +2371,15 @@
   },
   {
     "company": "BAE Systems",
+    "title": "Software Engineering Intern IV Summer 2027 Onsite",
+    "location": "Nashua, New Hampshire, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/128055BR/Software-Engineering-Intern-IV-Summer-2027-Onsite",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "software"
+  },
+  {
+    "company": "BAE Systems",
     "title": "Supply Chain Intern II Summer 2027",
     "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131676BR/Supply-Chain-Intern-II-Summer-2027",
@@ -2431,15 +2433,6 @@
     "category": "engineering"
   },
   {
-    "company": "BAE Systems",
-    "title": "VMEC Manufacturing Engineering Intern Summer 2027",
-    "location": "Manassas, Virginia, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/133628BR/VMEC-Manufacturing-Engineering-Intern-Summer-2027",
-    "date_found": "2026-12-15",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
     "company": "BWX Technologies",
     "title": "Computational Multiphysics Research Engineering Intern",
     "location": "Lynchburg, VA, US",
@@ -2447,6 +2440,15 @@
     "date_found": "2026-12-11",
     "disciplines": [],
     "category": "engineering"
+  },
+  {
+    "company": "BWX Technologies",
+    "title": "Environmental Health & Safety (EHS) Intern",
+    "location": "Lynchburg, VA, US",
+    "url": "https://careers.bwxt.com/job/Lynchburg-Environmental-Health-&-Safety-%28EHS%29-Intern-VA-24501/1459167200/",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "non-engineering"
   },
   {
     "company": "BWX Technologies",
@@ -3836,15 +3838,6 @@
   },
   {
     "company": "GE Aerospace",
-    "title": "Design Engineering Intern Bohemia NY Summer 2027",
-    "location": "Bohemia, New York, United States of America",
-    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5042864EXTERNALENGLOBAL/Design-Engineering-Intern-Bohemia-NY-Summer-2027",
-    "date_found": "2026-12-08",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "GE Aerospace",
     "title": "Digital Systems Engineering Intern Bohemia NY Summer 2027",
     "location": "Bohemia, New York, United States of America",
     "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5042961EXTERNALENGLOBAL/Digital-Systems-Engineering-Intern-Bohemia-NY-Summer-2027",
@@ -3872,19 +3865,28 @@
   },
   {
     "company": "GE Aerospace",
-    "title": "GE Aerospace Research 2027 Internship Enterprise Optimization",
+    "title": "GE Aerospace Research 2027 Internship Power Controls Systems",
     "location": "Niskayuna, New York, United States of America",
-    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044005EXTERNALENGLOBAL/GE-Aerospace-Research-2027-Internship-Enterprise-Optimization",
-    "date_found": "2026-12-08",
+    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044534EXTERNALENGLOBAL/GE-Aerospace-Research-2027-Internship-Power-Controls-Systems",
+    "date_found": "2026-12-12",
     "disciplines": [],
     "category": "engineering"
   },
   {
     "company": "GE Aerospace",
-    "title": "GE Aerospace Research 2027 Internship Power Controls Systems",
+    "title": "GE Aerospace Research Advanced Manufacturing Lab Inspection Technologies 2027 Internship",
     "location": "Niskayuna, New York, United States of America",
-    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044534EXTERNALENGLOBAL/GE-Aerospace-Research-2027-Internship-Power-Controls-Systems",
-    "date_found": "2026-12-12",
+    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044764EXTERNALENGLOBAL/GE-Aerospace-Research-Advanced-Manufacturing-Lab-Inspection-Technologies-2027-Internship",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "GE Aerospace",
+    "title": "GE Aerospace Research Advanced Manufacturing Lab Ultrasonic Inspection and Signal Processing 2027 Internship",
+    "location": "Niskayuna, New York, United States of America",
+    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044766EXTERNALENGLOBAL/GE-Aerospace-Research-Advanced-Manufacturing-Lab-Ultrasonic-Inspection-and-Signal-Processing-2027-Internship",
+    "date_found": "2026-12-16",
     "disciplines": [],
     "category": "engineering"
   },
@@ -3903,6 +3905,15 @@
     "location": "Niskayuna, New York, United States of America",
     "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5043004EXTERNALENGLOBAL/GE-Aerospace-Research-Controls-Optimization-Internship-2027",
     "date_found": "2026-11-10",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "GE Aerospace",
+    "title": "GE Aerospace Research Mechanical Components and Systems Internship 2027",
+    "location": "Niskayuna, New York, United States of America",
+    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044741EXTERNALENGLOBAL/GE-Aerospace-Research-Mechanical-Components-and-Systems-Internship-2027",
+    "date_found": "2026-12-16",
     "disciplines": [],
     "category": "engineering"
   },
@@ -5048,6 +5059,15 @@
   },
   {
     "company": "Howmet Aerospace",
+    "title": "Engineer Intern",
+    "location": "Winsted, CT, United States",
+    "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121213",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Howmet Aerospace",
     "title": "Engineering Intern - Summer 2027",
     "location": "Hampton, VA, United States",
     "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119830",
@@ -5327,6 +5347,15 @@
   },
   {
     "company": "Idaho National Laboratory",
+    "title": "Autonomous Manipulation for Hazardous Environments Intern - Summer 2027",
+    "location": "Idaho Falls, ID, United States",
+    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2550",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Idaho National Laboratory",
     "title": "Computational Material Modeling Intern - Summer 2027",
     "location": "Idaho Falls, ID, United States",
     "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2336",
@@ -5507,6 +5536,15 @@
   },
   {
     "company": "Idaho National Laboratory",
+    "title": "NRIC DOME Digital Twin Modeling & Validation Intern - Summer 2027",
+    "location": "Idaho Falls, ID, United States",
+    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2522",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Idaho National Laboratory",
     "title": "NRIC SI Solutions Intern - Summer 2027",
     "location": "Idaho Falls, ID, United States",
     "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520",
@@ -5558,6 +5596,15 @@
     "date_found": "2026-12-15",
     "disciplines": [],
     "category": "software"
+  },
+  {
+    "company": "Idaho National Laboratory",
+    "title": "Pyrochemical Science Internship - Summer 2027",
+    "location": "Idaho Falls, ID, United States",
+    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2467",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "engineering"
   },
   {
     "company": "Idaho National Laboratory",
@@ -5696,12 +5743,12 @@
   },
   {
     "company": "L3Harris",
-    "title": "Program Management Intern",
-    "location": "Lynchburg, VA",
-    "url": "https://careers.l3harris.com/en/job/lynchburg/program-management-intern/4832/100436629280",
-    "date_found": "2026-10-17",
+    "title": "Software Engineering Intern",
+    "location": "Salt Lake City, UT",
+    "url": "https://careers.l3harris.com/en/job/salt-lake-city/software-engineering-intern/4832/101356263136",
+    "date_found": "2026-12-16",
     "disciplines": [],
-    "category": "non-engineering"
+    "category": "software"
   },
   {
     "company": "L3Harris",
@@ -5927,6 +5974,17 @@
     "date_found": "2026-12-03",
     "disciplines": [],
     "category": "engineering"
+  },
+  {
+    "company": "LeoLabs",
+    "title": "Legal Operations Specialist - Intern ",
+    "location": "Chantilly, VA",
+    "url": "https://job-boards.greenhouse.io/leolabsinc/jobs/4556524009",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Legal"
+    ],
+    "category": "non-engineering"
   },
   {
     "company": "MIT Lincoln Laboratory",
@@ -6733,8 +6791,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
-    "date_found": "2026-09-29",
+    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
+    "date_found": "2026-12-08",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6742,8 +6800,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
-    "date_found": "2026-12-08",
+    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
+    "date_found": "2026-09-29",
     "disciplines": [],
     "category": "engineering"
   },
@@ -8310,6 +8368,15 @@
   },
   {
     "company": "Parsons",
+    "title": "Data Science Intern (Summer 2027)",
+    "location": "Huntsville, Alabama",
+    "url": "https://jobs.parsons.com/jobs/data-science-intern-summer-2027-huntsville-r-189304-jobs--internship-program--",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "software"
+  },
+  {
+    "company": "Parsons",
     "title": "Drainage Engineering Intern - Spring/Summer 2027",
     "location": "Sandy Springs, Georgia",
     "url": "https://jobs.parsons.com/jobs/drainage-engineering-intern-spring-summer-2027-sandy-springs-r-185609-jobs--internship-program--",
@@ -8368,6 +8435,15 @@
     "location": "Pasadena, California",
     "url": "https://jobs.parsons.com/jobs/i-c-engineering-intern-pasadena-r-187609-jobs--internship-program--",
     "date_found": "2026-11-10",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Parsons",
+    "title": "Missile Guidance &amp; Control Systems Intern (Summer 2027)",
+    "location": "Huntsville, Alabama",
+    "url": "https://jobs.parsons.com/jobs/missile-guidance-control-systems-intern-summer-2027-huntsville-r-189305-jobs--internship-program--",
+    "date_found": "2026-12-16",
     "disciplines": [],
     "category": "engineering"
   },
@@ -8706,6 +8782,17 @@
   },
   {
     "company": "Planet Labs",
+    "title": "Intern, Communications",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458370",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Global Communications and Government Affairs"
+    ],
+    "category": "non-engineering"
+  },
+  {
+    "company": "Planet Labs",
     "title": "Intern, Content Marketing (Customer Storytelling)",
     "location": "San Francisco, CA",
     "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460727",
@@ -8778,28 +8865,6 @@
     "date_found": "2026-12-12",
     "disciplines": [
       "Space Operations"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Planet Labs",
-    "title": "Intern, Spacecraft Systems Engineering",
-    "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
-    "date_found": "2026-12-11",
-    "disciplines": [
-      "Spacecraft Systems Engineering"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "PsiQuantum",
-    "title": "Intern, Optical Packaging and Characterization Engineer",
-    "location": "Milpitas, California",
-    "url": "https://www.psiquantum.com/apply?gh_jid=7761881003",
-    "date_found": "2026-07-09",
-    "disciplines": [
-      "4580 - Edge Coupling"
     ],
     "category": "engineering"
   },
@@ -10209,6 +10274,15 @@
   },
   {
     "company": "Redwire Space",
+    "title": "Hardware Engineering Internship Marlborough",
+    "location": "Massachusetts",
+    "url": "https://careers.rdw.com/jobs/hardware-engineering-internship-marlborough-massachusetts-united-states-49b52739-d8bc-4e3c-9b07-d69b1468b2e1",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Redwire Space",
     "title": "Mechanical Engineering Intern Summer 2027 Albuquerque",
     "location": "New Mexico",
     "url": "https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-albuquerque-new-mexico-united-states",
@@ -10239,22 +10313,22 @@
   {
     "company": "Rocket Lab",
     "title": "Electrical Engineering Intern Summer 2027",
-    "location": "Long Beach, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
-    "date_found": "2026-09-10",
+    "location": "Pasadena, CA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+    "date_found": "2026-09-17",
     "disciplines": [
-      "4015 USA Space Systems"
+      "2300 Avionics R&D"
     ],
     "category": "engineering"
   },
   {
     "company": "Rocket Lab",
     "title": "Electrical Engineering Intern Summer 2027",
-    "location": "Pasadena, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
-    "date_found": "2026-09-17",
+    "location": "Long Beach, CA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+    "date_found": "2026-09-10",
     "disciplines": [
-      "2300 Avionics R&D"
+      "4015 USA Space Systems"
     ],
     "category": "engineering"
   },
@@ -10316,22 +10390,22 @@
   {
     "company": "Rocket Lab",
     "title": "Ground Systems Engineering Intern Summer 2027",
-    "location": "Stennis Space Center, MS",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007202003",
-    "date_found": "2026-10-20",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
+    "date_found": "2026-11-03",
     "disciplines": [
-      "2246 Neutron - Stennis"
+      "2261 SSC Manufacturing Engineering"
     ],
     "category": "engineering"
   },
   {
     "company": "Rocket Lab",
     "title": "Ground Systems Engineering Intern Summer 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
-    "date_found": "2026-11-03",
+    "location": "Stennis Space Center, MS",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007202003",
+    "date_found": "2026-10-20",
     "disciplines": [
-      "2261 SSC Manufacturing Engineering"
+      "2246 Neutron - Stennis"
     ],
     "category": "engineering"
   },
@@ -10382,22 +10456,22 @@
   {
     "company": "Rocket Lab",
     "title": "Manufacturing Engineering Intern Summer 2027",
-    "location": "Wallops Island, VA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
-    "date_found": "2026-09-17",
+    "location": "Long Beach, CA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+    "date_found": "2026-09-16",
     "disciplines": [
-      "2248 Neutron - WDC Production"
+      "2420 USA Manufacturing Engineering"
     ],
     "category": "engineering"
   },
   {
     "company": "Rocket Lab",
     "title": "Manufacturing Engineering Intern Summer 2027",
-    "location": "Long Beach, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
-    "date_found": "2026-09-16",
+    "location": "Wallops Island, VA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
+    "date_found": "2026-09-17",
     "disciplines": [
-      "2420 USA Manufacturing Engineering"
+      "2248 Neutron - WDC Production"
     ],
     "category": "engineering"
   },
@@ -10453,17 +10527,6 @@
     "date_found": "2026-09-17",
     "disciplines": [
       "LD303 SolAero - R&D Cell Product Dev & Eng"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "RF Design Intern",
-    "location": "Long Beach, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217182003",
-    "date_found": "2026-12-02",
-    "disciplines": [
-      "4015 USA Space Systems"
     ],
     "category": "engineering"
   },
@@ -10547,17 +10610,6 @@
   {
     "company": "Rocket Lab",
     "title": "Systems Engineering Intern Summer 2027",
-    "location": "Pasadena, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
-    "date_found": "2026-09-17",
-    "disciplines": [
-      "4015 USA Space Systems"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Systems Engineering Intern Summer 2027",
     "location": "Tucson, AZ",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
     "date_found": "2026-09-17",
@@ -10574,6 +10626,17 @@
     "date_found": "2026-09-17",
     "disciplines": [
       "106 OS - Design Engineering"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Rocket Lab",
+    "title": "Systems Engineering Intern Summer 2027",
+    "location": "Pasadena, CA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+    "date_found": "2026-09-17",
+    "disciplines": [
+      "4015 USA Space Systems"
     ],
     "category": "engineering"
   },
@@ -10605,6 +10668,33 @@
     "location": "Livonia, MI",
     "url": "https://jobs.roush.com/us/en/job/job_20260915142524_JNRT87OZXUX6UAUQ/Powertrain-Calibration-Engineering-Intern-Winter-Spring-2027",
     "date_found": "2026-09-17",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "SAIC",
+    "title": "Aerospace Engineering Intern",
+    "location": "El Segundo, CA, United States",
+    "url": "https://jobs.saic.com/jobs/18570622-aerospace-engineering-intern",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "SAIC",
+    "title": "Business Management Intern",
+    "location": "Remote Work, AL, United States",
+    "url": "https://jobs.saic.com/jobs/18583219-business-management-intern",
+    "date_found": "2026-12-16",
+    "disciplines": [],
+    "category": "non-engineering"
+  },
+  {
+    "company": "SAIC",
+    "title": "Technical Intern",
+    "location": "Reston, VA, United States",
+    "url": "https://jobs.saic.com/jobs/18485645-technical-intern",
+    "date_found": "2026-12-16",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11088,8 +11178,8 @@
     "company": "Snorkel AI",
     "title": "Research Internship —  Frontier Benchmarks & Environments ",
     "location": "San Francisco, CA (Hybrid)",
-    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
-    "date_found": "2026-12-02",
+    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004?gh_jid=6275583004",
+    "date_found": "2026-12-16",
     "disciplines": [
       "316 - Research"
     ],
@@ -11099,8 +11189,8 @@
     "company": "Snorkel AI",
     "title": "Research Internship — Human AI Systems",
     "location": "San Francisco, CA (Hybrid)",
-    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
-    "date_found": "2026-12-01",
+    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004",
+    "date_found": "2026-12-16",
     "disciplines": [
       "316 - Research"
     ],
@@ -11110,8 +11200,8 @@
     "company": "Snorkel AI",
     "title": "Research Internship — Open Benchmarks Red Team",
     "location": "San Francisco, CA (Hybrid)",
-    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
-    "date_found": "2026-12-01",
+    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004?gh_jid=6275128004",
+    "date_found": "2026-12-16",
     "disciplines": [
       "316 - Research"
     ],
@@ -11121,8 +11211,8 @@
     "company": "Snorkel AI",
     "title": "Research Internship — RL",
     "location": "San Francisco, CA (Hybrid)",
-    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
-    "date_found": "2026-12-02",
+    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004?gh_jid=6277005004",
+    "date_found": "2026-12-16",
     "disciplines": [
       "316 - Research"
     ],
@@ -12480,24 +12570,6 @@
     "category": "engineering"
   },
   {
-    "company": "Torch Technologies",
-    "title": "Electrical Engineering Intern – Summer 2027 – Returning Interns Only",
-    "location": "Huntsville, AL",
-    "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2285",
-    "date_found": "2026-12-12",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Torch Technologies",
-    "title": "Electrical Engineering Intern – Summer 2027 – Returning Interns Only",
-    "location": "Huntsville, AL",
-    "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2286",
-    "date_found": "2026-12-12",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
     "company": "Two Six Technologies",
     "title": "Security Operations Intern",
     "location": "Arlington, Virginia",
@@ -12533,22 +12605,22 @@
   {
     "company": "Two Six Technologies",
     "title": "Summer Research Intern",
-    "location": "Dayton, Ohio",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6239627004",
-    "date_found": "2026-11-05",
+    "location": "Arlington, Virginia",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004",
+    "date_found": "2026-11-03",
     "disciplines": [
-      "Trusted Electronics & Effects (TE2)"
+      "TE2 Trusted Electronics - Secure Comms"
     ],
     "category": "engineering"
   },
   {
     "company": "Two Six Technologies",
     "title": "Summer Research Intern",
-    "location": "Arlington, Virginia",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004",
-    "date_found": "2026-11-03",
+    "location": "Dayton, Ohio",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6239627004",
+    "date_found": "2026-11-05",
     "disciplines": [
-      "TE2 Trusted Electronics - Secure Comms"
+      "Trusted Electronics & Effects (TE2)"
     ],
     "category": "engineering"
   },
@@ -12642,8 +12714,8 @@
     "company": "Varda Space Industries",
     "title": "Aerodynamics & Analysis Engineering Internship - Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003",
-    "date_found": "2026-10-01",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003?gh_jid=8010632003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12653,8 +12725,8 @@
     "company": "Varda Space Industries",
     "title": "Avionics Engineering Internship - Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003",
-    "date_found": "2026-10-01",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003?gh_jid=8010158003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12664,8 +12736,8 @@
     "company": "Varda Space Industries",
     "title": "Cybersecurity Internship - Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003",
-    "date_found": "2026-10-01",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12675,8 +12747,8 @@
     "company": "Varda Space Industries",
     "title": "Environmental Health & Safety (EHS) Internship – Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7527870003",
-    "date_found": "2026-10-17",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7527870003?gh_jid=7527870003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12686,8 +12758,8 @@
     "company": "Varda Space Industries",
     "title": "Flight Software Internship - Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003",
-    "date_found": "2026-10-01",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12697,8 +12769,8 @@
     "company": "Varda Space Industries",
     "title": "Manufacturing Engineering Internship - Spring 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003",
-    "date_found": "2026-08-07",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003?gh_jid=7824767003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12708,8 +12780,8 @@
     "company": "Varda Space Industries",
     "title": "Manufacturing Engineering Internship - Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
-    "date_found": "2026-10-01",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12719,8 +12791,8 @@
     "company": "Varda Space Industries",
     "title": "Pharmaceutical Lab Internship (Crystallization) Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003",
-    "date_found": "2026-10-23",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003?gh_jid=8040897003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12730,8 +12802,8 @@
     "company": "Varda Space Industries",
     "title": "Site Reliability Internship - Spring 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003",
-    "date_found": "2026-08-07",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003?gh_jid=7824814003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12741,8 +12813,8 @@
     "company": "Varda Space Industries",
     "title": "Site Reliability Internship - Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
-    "date_found": "2026-11-07",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12752,8 +12824,8 @@
     "company": "Varda Space Industries",
     "title": "Structures Engineering Internship - Spring 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8227114003",
-    "date_found": "2026-12-09",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12763,8 +12835,8 @@
     "company": "Varda Space Industries",
     "title": "Supply Chain Internship - Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8222826003",
-    "date_found": "2026-12-08",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12774,8 +12846,8 @@
     "company": "Varda Space Industries",
     "title": "Vehicle Integration & Test Internship - Spring 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003",
-    "date_found": "2026-08-07",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003?gh_jid=7824772003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12785,8 +12857,8 @@
     "company": "Varda Space Industries",
     "title": "Vehicle Integration & Test Internship - Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003",
-    "date_found": "2026-10-01",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003?gh_jid=8010170003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
     ],
@@ -12877,6 +12949,105 @@
     "date_found": "2026-09-28",
     "disciplines": [
       "Intern"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Vulcan Elements",
+    "title": "Engineering Intern",
+    "location": "Benson, NC",
+    "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5503051008",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Commercial Manufacturing "
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Vulcan Elements",
+    "title": "Environmental, Health, and Safety Intern",
+    "location": "Benson, NC",
+    "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5500392008",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Commercial Manufacturing "
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Vulcan Elements",
+    "title": "Graduate Intern - Metallization",
+    "location": "Research Triangle Park, NC",
+    "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5510795008",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Research & Development "
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Vulcan Elements",
+    "title": "Instructional Design Intern",
+    "location": "Benson, NC",
+    "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5500266008",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "People Operations"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Vulcan Elements",
+    "title": "MBA Intern",
+    "location": "Research Triangle Park, NC ",
+    "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5510802008",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Commercial Manufacturing "
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Vulcan Elements",
+    "title": "MBA Intern",
+    "location": "Research Triangle Park, NC ",
+    "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5502998008",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Commercial Manufacturing "
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Vulcan Elements",
+    "title": "Materials & Process Intern",
+    "location": "Research Triangle Park, NC",
+    "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5510791008",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Research & Development "
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Vulcan Elements",
+    "title": "Materials Analysis Engineering Intern",
+    "location": "Research Triangle Park, NC",
+    "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5510782008",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Research & Development "
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Vulcan Elements",
+    "title": "SCADA/HMI Engineering Intern",
+    "location": "Benson, NC",
+    "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5507034008",
+    "date_found": "2026-12-16",
+    "disciplines": [
+      "Commercial Manufacturing "
     ],
     "category": "engineering"
   },
@@ -12972,17 +13143,6 @@
   },
   {
     "company": "Zipline",
-    "title": "Commercial Marketplace Strategy and Operations Intern (Summer 2027)",
-    "location": "South San Francisco, California, USA",
-    "url": "https://www.zipline.com/open-roles/7985002003?gh_jid=7985002003",
-    "date_found": "2026-09-16",
-    "disciplines": [
-      "2027 Internships"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Zipline",
     "title": "Community Engagement Intern (Summer 2027)",
     "location": "Austin, Texas, USA; Dallas-Fort Worth, Texas, USA; Phoenix, Arizona, USA",
     "url": "https://www.zipline.com/open-roles/7868195003?gh_jid=7868195003",
@@ -13053,6 +13213,17 @@
     "location": "South San Francisco, California, USA",
     "url": "https://www.zipline.com/open-roles/7985004003?gh_jid=7985004003",
     "date_found": "2026-09-03",
+    "disciplines": [
+      "2027 Internships"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Zipline",
+    "title": "Mechanical Engineer Intern (Summer 2027)",
+    "location": "South San Francisco, California, USA",
+    "url": "https://www.zipline.com/open-roles/7866071003?gh_jid=7866071003",
+    "date_found": "2026-12-16",
     "disciplines": [
       "2027 Internships"
     ],
