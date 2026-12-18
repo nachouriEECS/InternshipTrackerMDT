@@ -12,15 +12,6 @@
   },
   {
     "company": "ATI",
-    "title": "Design Engineering Intern Summer 2027",
-    "location": "Cudahy,Wisconsin,United States",
-    "url": "https://careers.atimaterials.com/us/en/job/26-3620/Design-Engineering-Intern-Summer-2027",
-    "date_found": "2026-11-13",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "ATI",
     "title": "Manufacturing Learning Development Intern Technical Documentation Summer 2027 Internship",
     "location": "Cudahy,Wisconsin,United States",
     "url": "https://careers.atimaterials.com/us/en/job/26-3621/Manufacturing-Learning-Development-Intern-Technical-Documentation-Summer-2027-Internship",
@@ -1631,17 +1622,6 @@
   },
   {
     "company": "Astranis",
-    "title": "RF Hardware Intern (Winter 2027)",
-    "location": "San Francisco",
-    "url": "https://job-boards.greenhouse.io/astranis/jobs/4708417006",
-    "date_found": "2026-10-01",
-    "disciplines": [
-      "Payload Internships"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Astranis",
     "title": "Radiation Effects Engineer Intern (Winter 2027)",
     "location": "San Francisco",
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4704335006",
@@ -1803,24 +1783,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027 Cedar Rapids IA",
-    "location": "Cedar Rapids, Iowa, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131487BR/Contracts-Intern-Summer-2027-Cedar-Rapids-IA",
-    "date_found": "2026-12-16",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027 Endicott NY Hybrid",
-    "location": "Endicott, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131991BR/Contracts-Intern-Summer-2027-Endicott-NY-Hybrid",
-    "date_found": "2026-12-15",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Contracts Intern Summer 2027 Fort Wayne IN",
     "location": "Fort Wayne, Indiana, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131590BR/Contracts-Intern-Summer-2027-Fort-Wayne-IN",
@@ -1834,15 +1796,6 @@
     "location": "Greenlawn, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131581BR/Contracts-Intern-Summer-2027-Greenlawn-NY-Hybrid",
     "date_found": "2026-12-09",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027 New Hampshire",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131749BR/Contracts-Intern-Summer-2027-New-Hampshire",
-    "date_found": "2026-12-15",
     "disciplines": [],
     "category": "non-engineering"
   },
@@ -1884,15 +1837,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Eclipse RF Business and Site Operations Intern Co op Spring 2027",
-    "location": "Dallas, Texas, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/133059BR/Eclipse-RF-Business-and-Site-Operations-Intern-Co-op-Spring-2027",
-    "date_found": "2026-12-16",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Electrical Engineering Electronics Technology Test Intern Co op 2027 Part Time",
     "location": "Greenlawn, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/132147BR/Electrical-Engineering-Electronics-Technology-Test-Intern-Co-op-2027-Part-Time",
@@ -1929,10 +1873,19 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Electronic Systems Finance Intern III Summer 2027 Hybrid",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/130393BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
-    "date_found": "2026-12-01",
+    "title": "Electronic Combat Solutions Operations Mechanical Engineering Intern II Summer 2027",
+    "location": "Nashua, New Hampshire, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129212BR/Electronic-Combat-Solutions-Operations-Mechanical-Engineering-Intern-II-Summer-2027",
+    "date_found": "2026-12-18",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "BAE Systems",
+    "title": "Electronic Systems Finance Intern III Summer 2027",
+    "location": "Nashua, New Hampshire, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129972BR/Electronic-Systems-Finance-Intern-III-Summer-2027",
+    "date_found": "2026-12-18",
     "disciplines": [],
     "category": "engineering"
   },
@@ -1942,6 +1895,15 @@
     "location": "Endicott, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/129132BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
     "date_found": "2026-12-12",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "BAE Systems",
+    "title": "Electronic Systems Finance Intern III Summer 2027 Hybrid",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/130393BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
+    "date_found": "2026-12-01",
     "disciplines": [],
     "category": "engineering"
   },
@@ -1974,6 +1936,15 @@
   },
   {
     "company": "BAE Systems",
+    "title": "Engineering Intern III Summer 2027",
+    "location": "Endicott, New York, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129873BR/Engineering-Intern-III-Summer-2027",
+    "date_found": "2026-12-18",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "BAE Systems",
     "title": "F 35 Program Quality Engineer Intern III Summer 2027 Nashua NH",
     "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131945BR/F-35-Program-Quality-Engineer-Intern-III-Summer-2027-Nashua-NH",
@@ -1983,10 +1954,10 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Facilities Project Management Intern III Onsite Summer 2027",
+    "title": "Facilities Project Management Intern Onsite Summer 2027",
     "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/130468BR/Facilities-Project-Management-Intern-III-Onsite-Summer-2027",
-    "date_found": "2026-12-16",
+    "url": "https://jobs.baesystems.com/global/en/job/129504BR/Facilities-Project-Management-Intern-Onsite-Summer-2027",
+    "date_found": "2026-12-18",
     "disciplines": [],
     "category": "non-engineering"
   },
@@ -2010,10 +1981,10 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Industrial Engineering Intern II Summer 2027 Austin TX",
-    "location": "Austin, Texas, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131671BR/Industrial-Engineering-Intern-II-Summer-2027-Austin-TX",
-    "date_found": "2026-12-16",
+    "title": "Hardware Engineering Intern III Summer 2027 Onsite",
+    "location": "San Diego, California, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129896BR/Hardware-Engineering-Intern-III-Summer-2027-Onsite",
+    "date_found": "2026-12-18",
     "disciplines": [],
     "category": "engineering"
   },
@@ -2023,15 +1994,6 @@
     "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131674BR/Industrial-Engineering-Intern-II-Summer-2027-Nashua-NH",
     "date_found": "2026-12-09",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Industrial Engineering Intern II Summer 2027 Nashua NH",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131670BR/Industrial-Engineering-Intern-II-Summer-2027-Nashua-NH",
-    "date_found": "2026-12-16",
     "disciplines": [],
     "category": "engineering"
   },
@@ -2235,6 +2197,24 @@
   },
   {
     "company": "BAE Systems",
+    "title": "Software Developer Intern III Summer 2027 Onsite",
+    "location": "Rome, New York, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129774BR/Software-Developer-Intern-III-Summer-2027-Onsite",
+    "date_found": "2026-12-18",
+    "disciplines": [],
+    "category": "software"
+  },
+  {
+    "company": "BAE Systems",
+    "title": "Software Engineering Intern II Summer 2027 Onsite",
+    "location": "Totowa, New Jersey, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/130817BR/Software-Engineering-Intern-II-Summer-2027-Onsite",
+    "date_found": "2026-12-18",
+    "disciplines": [],
+    "category": "software"
+  },
+  {
+    "company": "BAE Systems",
     "title": "Software Engineering Intern II Summer 2027 Onsite",
     "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/128054BR/Software-Engineering-Intern-II-Summer-2027-Onsite",
@@ -2248,6 +2228,15 @@
     "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/127189BR/Software-Engineering-Intern-III-Summer-2027",
     "date_found": "2026-11-13",
+    "disciplines": [],
+    "category": "software"
+  },
+  {
+    "company": "BAE Systems",
+    "title": "Software Engineering Intern III Summer 2027 Onsite",
+    "location": "San Diego, California, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129576BR/Software-Engineering-Intern-III-Summer-2027-Onsite",
+    "date_found": "2026-12-18",
     "disciplines": [],
     "category": "software"
   },
@@ -2320,15 +2309,6 @@
     "location": "Westminster, Colorado, United States",
     "url": "https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027",
     "date_found": "2026-12-10",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "VMEC Manufacturing Engineering Intern Summer 2027",
-    "location": "Manassas, Virginia, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/133628BR/VMEC-Manufacturing-Engineering-Intern-Summer-2027",
-    "date_found": "2026-12-16",
     "disciplines": [],
     "category": "engineering"
   },
@@ -5351,6 +5331,15 @@
   },
   {
     "company": "Idaho National Laboratory",
+    "title": "Gamma/Neutron Imaging Intern - Summer 2027",
+    "location": "Idaho Falls, ID, United States",
+    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417",
+    "date_found": "2026-12-18",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Idaho National Laboratory",
     "title": "Geo-Hydrogen Intern - Summer 2027",
     "location": "Idaho Falls, ID, United States",
     "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2476",
@@ -5441,10 +5430,10 @@
   },
   {
     "company": "Idaho National Laboratory",
-    "title": "Metallic Nuclear Fuel Fabrication and Characterization Intern - Spring 2027",
+    "title": "Molten Salt Intern - Summer 2027",
     "location": "Idaho Falls, ID, United States",
-    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2401",
-    "date_found": "2026-12-01",
+    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2194",
+    "date_found": "2026-12-18",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6687,8 +6676,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
-    "date_found": "2026-12-08",
+    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
+    "date_found": "2026-09-29",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6696,8 +6685,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
-    "date_found": "2026-09-29",
+    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
+    "date_found": "2026-12-08",
     "disciplines": [],
     "category": "engineering"
   },
@@ -8722,6 +8711,17 @@
   },
   {
     "company": "Planet Labs",
+    "title": "Intern, Electrical Engineer",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
+    "date_found": "2026-12-18",
+    "disciplines": [
+      "RF, Comms & Electrical Engineering"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Planet Labs",
     "title": "Intern, Employee Experience",
     "location": "San Francisco, CA",
     "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458605",
@@ -8735,8 +8735,8 @@
     "company": "Planet Labs",
     "title": "Intern, Finance & Accounting",
     "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458747",
-    "date_found": "2026-12-11",
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458238",
+    "date_found": "2026-12-12",
     "disciplines": [
       "Accounting"
     ],
@@ -8746,8 +8746,8 @@
     "company": "Planet Labs",
     "title": "Intern, Finance & Accounting",
     "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458238",
-    "date_found": "2026-12-12",
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458747",
+    "date_found": "2026-12-11",
     "disciplines": [
       "Accounting"
     ],
@@ -10385,22 +10385,22 @@
   {
     "company": "Rocket Lab",
     "title": "Ground Systems Engineering Intern Summer 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
-    "date_found": "2026-11-03",
+    "location": "Stennis Space Center, MS",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007202003",
+    "date_found": "2026-10-20",
     "disciplines": [
-      "2261 SSC Manufacturing Engineering"
+      "2246 Neutron - Stennis"
     ],
     "category": "engineering"
   },
   {
     "company": "Rocket Lab",
     "title": "Ground Systems Engineering Intern Summer 2027",
-    "location": "Stennis Space Center, MS",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007202003",
-    "date_found": "2026-10-20",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
+    "date_found": "2026-11-03",
     "disciplines": [
-      "2246 Neutron - Stennis"
+      "2261 SSC Manufacturing Engineering"
     ],
     "category": "engineering"
   },
@@ -10440,22 +10440,22 @@
   {
     "company": "Rocket Lab",
     "title": "Manufacturing Engineering Intern Summer 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
-    "date_found": "2026-09-16",
+    "location": "Wallops Island, VA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
+    "date_found": "2026-09-17",
     "disciplines": [
-      "2261 SSC Manufacturing Engineering"
+      "2248 Neutron - WDC Production"
     ],
     "category": "engineering"
   },
   {
     "company": "Rocket Lab",
     "title": "Manufacturing Engineering Intern Summer 2027",
-    "location": "Wallops Island, VA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
-    "date_found": "2026-09-17",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
+    "date_found": "2026-09-16",
     "disciplines": [
-      "2248 Neutron - WDC Production"
+      "2261 SSC Manufacturing Engineering"
     ],
     "category": "engineering"
   },
@@ -10572,22 +10572,22 @@
   {
     "company": "Rocket Lab",
     "title": "Supply Chain Intern Summer 2027",
-    "location": "Silver Spring, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
-    "date_found": "2026-10-17",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+    "date_found": "2026-09-17",
     "disciplines": [
-      "122 OS - Supply Chain"
+      "2652 USA Supply Chain"
     ],
     "category": "non-engineering"
   },
   {
     "company": "Rocket Lab",
     "title": "Supply Chain Intern Summer 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
-    "date_found": "2026-09-17",
+    "location": "Silver Spring, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
+    "date_found": "2026-10-17",
     "disciplines": [
-      "2652 USA Supply Chain"
+      "122 OS - Supply Chain"
     ],
     "category": "non-engineering"
   },
@@ -10605,22 +10605,22 @@
   {
     "company": "Rocket Lab",
     "title": "Systems Engineering Intern Summer 2027",
-    "location": "Pasadena, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+    "location": "Chantilly, VA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
     "date_found": "2026-09-17",
     "disciplines": [
-      "4015 USA Space Systems"
+      "106 OS - Design Engineering"
     ],
     "category": "engineering"
   },
   {
     "company": "Rocket Lab",
     "title": "Systems Engineering Intern Summer 2027",
-    "location": "Chantilly, VA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+    "location": "Pasadena, CA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
     "date_found": "2026-09-17",
     "disciplines": [
-      "106 OS - Design Engineering"
+      "4015 USA Space Systems"
     ],
     "category": "engineering"
   },
@@ -10793,17 +10793,6 @@
     "location": "New York, NY; San Francisco, CA",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
     "date_found": "2026-10-20",
-    "disciplines": [
-      "University"
-    ],
-    "category": "software"
-  },
-  {
-    "company": "Scale AI",
-    "title": "Software Engineering Intern (Summer 2027) ",
-    "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-    "date_found": "2026-09-04",
     "disciplines": [
       "University"
     ],
@@ -12552,8 +12541,19 @@
     "company": "Two Six Technologies",
     "title": "Summer Research Intern",
     "location": "Arlington, Virginia",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6228304004",
-    "date_found": "2026-10-28",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6288562004",
+    "date_found": "2026-12-15",
+    "disciplines": [
+      "TE2 - Trusted Electronics"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Two Six Technologies",
+    "title": "Summer Research Intern",
+    "location": "Dayton, Ohio",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6239627004",
+    "date_found": "2026-11-05",
     "disciplines": [
       "Trusted Electronics & Effects (TE2)"
     ],
@@ -12574,19 +12574,8 @@
     "company": "Two Six Technologies",
     "title": "Summer Research Intern",
     "location": "Arlington, Virginia",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6288562004",
-    "date_found": "2026-12-15",
-    "disciplines": [
-      "TE2 - Trusted Electronics"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Two Six Technologies",
-    "title": "Summer Research Intern",
-    "location": "Dayton, Ohio",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6239627004",
-    "date_found": "2026-11-05",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6228304004",
+    "date_found": "2026-10-28",
     "disciplines": [
       "Trusted Electronics & Effects (TE2)"
     ],
