@@ -1028,22 +1028,22 @@
   {
     "company": "Anduril",
     "title": "2027 Product Sourcing Engineer Intern",
-    "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
-    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007",
-    "date_found": "2026-10-21",
+    "location": "Bellevue, Washington, United States; Costa Mesa, California, United States",
+    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007",
+    "date_found": "2026-12-16",
     "disciplines": [
-      "Templates : Intern"
+      "Hardware Operations : Supply Chain : Program Management"
     ],
     "category": "engineering"
   },
   {
     "company": "Anduril",
     "title": "2027 Product Sourcing Engineer Intern",
-    "location": "Bellevue, Washington, United States; Costa Mesa, California, United States",
-    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007",
-    "date_found": "2026-12-16",
+    "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
+    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007",
+    "date_found": "2026-10-21",
     "disciplines": [
-      "Hardware Operations : Supply Chain : Program Management"
+      "Templates : Intern"
     ],
     "category": "engineering"
   },
@@ -1788,6 +1788,15 @@
   },
   {
     "company": "BAE Systems",
+    "title": "Customer Analyst Intern Summer 2027",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/132613BR/Customer-Analyst-Intern-Summer-2027",
+    "date_found": "2026-12-21",
+    "disciplines": [],
+    "category": "non-engineering"
+  },
+  {
+    "company": "BAE Systems",
     "title": "Cyber Security Software Developer Internship",
     "location": "Falls Church, Virginia, United States",
     "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
@@ -1797,10 +1806,10 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Eclipse RF Business and Site Operations Intern Co op Spring 2027",
-    "location": "Dallas, Texas, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/133059BR/Eclipse-RF-Business-and-Site-Operations-Intern-Co-op-Spring-2027",
-    "date_found": "2026-12-20",
+    "title": "Electrical Engineering Intern Summer 2027",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/132825BR/Electrical-Engineering-Intern-Summer-2027",
+    "date_found": "2026-12-21",
     "disciplines": [],
     "category": "engineering"
   },
@@ -1816,18 +1825,18 @@
   {
     "company": "BAE Systems",
     "title": "Electronic Systems Finance Intern III Summer 2027 Hybrid",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/130393BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
-    "date_found": "2026-12-01",
+    "location": "Endicott, New York, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129132BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
+    "date_found": "2026-12-12",
     "disciplines": [],
     "category": "engineering"
   },
   {
     "company": "BAE Systems",
     "title": "Electronic Systems Finance Intern III Summer 2027 Hybrid",
-    "location": "Endicott, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/129132BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
-    "date_found": "2026-12-12",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/130393BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
+    "date_found": "2026-12-01",
     "disciplines": [],
     "category": "engineering"
   },
@@ -1999,6 +2008,15 @@
     "location": "Cedar Rapids, Iowa, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131041BR/Quality-Engineering-Intern-II-Summer-2027-Cedar-Rapids-IA",
     "date_found": "2026-10-28",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "BAE Systems",
+    "title": "Research Engineering Intern IV Summer 2027 Onsite",
+    "location": "Merrimack, New Hampshire, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/131390BR/Research-Engineering-Intern-IV-Summer-2027-Onsite",
+    "date_found": "2026-12-21",
     "disciplines": [],
     "category": "engineering"
   },
@@ -3396,6 +3414,15 @@
   },
   {
     "company": "GE Aerospace",
+    "title": "GE Aerospace Research 2027 Internship Electric Machines and Systems",
+    "location": "Niskayuna, New York, United States of America",
+    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044049EXTERNALENGLOBAL/GE-Aerospace-Research-2027-Internship-Electric-Machines-and-Systems",
+    "date_found": "2026-12-21",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "GE Aerospace",
     "title": "GE Aerospace Research 2027 Internship Enterprise Optimization",
     "location": "Niskayuna, New York, United States of America",
     "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044005EXTERNALENGLOBAL/GE-Aerospace-Research-2027-Internship-Enterprise-Optimization",
@@ -3472,6 +3499,15 @@
     "location": "Hooksett, New Hampshire, United States of America",
     "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5041386EXTERNALENGLOBAL/Manufacturing-Supply-Chain-Intern-Hooksett-NH-Summer-2027",
     "date_found": "2026-10-17",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "GE Aerospace",
+    "title": "Propulsion Performance Engineering Intern Bohemia NY Summer 2027",
+    "location": "Bohemia, New York, United States of America",
+    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5042754EXTERNALENGLOBAL/Propulsion-Performance-Engineering-Intern-Bohemia-NY-Summer-2027",
+    "date_found": "2026-12-21",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6268,8 +6304,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
-    "date_found": "2026-09-29",
+    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
+    "date_found": "2026-12-08",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6277,8 +6313,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
-    "date_found": "2026-12-08",
+    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
+    "date_found": "2026-09-29",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6304,8 +6340,8 @@
     "company": "MITRE",
     "title": "Systems Engineering Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118208/Systems-Engineering-Intern",
-    "date_found": "2026-12-18",
+    "url": "https://careers.mitre.org/us/en/job/R117634/Systems-Engineering-Intern",
+    "date_found": "2026-09-29",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6313,8 +6349,8 @@
     "company": "MITRE",
     "title": "Systems Engineering Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R117634/Systems-Engineering-Intern",
-    "date_found": "2026-09-29",
+    "url": "https://careers.mitre.org/us/en/job/R118208/Systems-Engineering-Intern",
+    "date_found": "2026-12-18",
     "disciplines": [],
     "category": "engineering"
   },
@@ -8345,8 +8381,8 @@
     "company": "Planet Labs",
     "title": "Intern, Finance & Accounting",
     "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458238",
-    "date_found": "2026-12-12",
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458747",
+    "date_found": "2026-12-11",
     "disciplines": [
       "Accounting"
     ],
@@ -8356,8 +8392,8 @@
     "company": "Planet Labs",
     "title": "Intern, Finance & Accounting",
     "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458747",
-    "date_found": "2026-12-11",
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458238",
+    "date_found": "2026-12-12",
     "disciplines": [
       "Accounting"
     ],
@@ -11060,12 +11096,12 @@
   },
   {
     "company": "TTM Technologies",
-    "title": "2027 Summer Intern (Software, Chemical, Mechanical)",
-    "location": "",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/XMLNAME-2027-Summer-Intern--Software--Chemical--Mechanical-_R18142",
-    "date_found": "2026-09-17",
+    "title": "2027 Summer Intern (Chemical Engineer)",
+    "location": "Forest Grove, OR",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Forest-Grove-OR/XMLNAME-2027-Summer-Intern--Chemical-Engineer-_R19593",
+    "date_found": "2026-12-21",
     "disciplines": [],
-    "category": "software"
+    "category": "engineering"
   },
   {
     "company": "TTM Technologies",
@@ -11123,6 +11159,15 @@
   },
   {
     "company": "TTM Technologies",
+    "title": "Marketing Internship",
+    "location": "Remote - USA",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Remote---USA/Marketing-Internship_R19560",
+    "date_found": "2026-12-21",
+    "disciplines": [],
+    "category": "non-engineering"
+  },
+  {
+    "company": "TTM Technologies",
     "title": "Mechanical / Industrial Engineering Internship 2027",
     "location": "Farmingdale, NY",
     "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Mechanical---Industrial-Engineering-Internship-2027_R17958",
@@ -11154,6 +11199,15 @@
     "location": "Chippewa Falls, WI",
     "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Chippewa-Falls-WI/Mechanical-Engineering-Intern--Summer-2027-_R18160",
     "date_found": "2026-09-17",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "TTM Technologies",
+    "title": "Mechanical Engineering Intern - Summer 2027",
+    "location": "Santa Ana, CA",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Santa-Ana-CA/Mechanical-Engineering-Intern---Summer-2027_R19320-1",
+    "date_found": "2026-12-21",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11195,19 +11249,19 @@
   },
   {
     "company": "TTM Technologies",
-    "title": "Process Engineer Intern (Jan-May 2027)",
+    "title": "Process Engineer Intern (Summer 2027)",
     "location": "Syracuse, NY",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Process-Engineer-Intern--Jan-May-2027-_R18105",
-    "date_found": "2026-10-06",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Process-Engineer-Intern--Summer-2027-_R18102",
+    "date_found": "2026-09-21",
     "disciplines": [],
     "category": "engineering"
   },
   {
     "company": "TTM Technologies",
-    "title": "Process Engineer Intern (Summer 2027)",
-    "location": "Syracuse, NY",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Process-Engineer-Intern--Summer-2027-_R18102",
-    "date_found": "2026-09-21",
+    "title": "Process Engineering Intern (Assembly) - Summer 2027",
+    "location": "Denver, CO",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Denver-CO/Process-Engineering-Intern--Assembly----Summer-2027_R19396",
+    "date_found": "2026-12-21",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11231,10 +11285,10 @@
   },
   {
     "company": "TTM Technologies",
-    "title": "Process Engineering Intern - Summer 2027",
-    "location": "Santa Ana, CA",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Santa-Ana-CA/Process-Engineering-Intern---Summer-2027_R17867",
-    "date_found": "2026-09-01",
+    "title": "Process Engineering Intern (PWB) - Summer 2027",
+    "location": "Denver, CO",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Denver-CO/Process-Engineering-Intern--PWB----Summer-2027_R19397",
+    "date_found": "2026-12-21",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11279,15 +11333,6 @@
     "title": "RF/Microwave Intern (Jan-May 2027)",
     "location": "Syracuse-W, NY",
     "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-W-NY/RF-Microwave-Intern--Jan-May-2027-_R18111",
-    "date_found": "2026-09-23",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "TTM Technologies",
-    "title": "RF/Microwave Intern (Summer 2027)",
-    "location": "Syracuse-W, NY",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-W-NY/RF-Microwave-Intern--Summer-2027-_R18110",
     "date_found": "2026-09-23",
     "disciplines": [],
     "category": "engineering"
@@ -11340,36 +11385,9 @@
   {
     "company": "TTM Technologies",
     "title": "Summer 2027 Engineering Intern",
-    "location": "North Jackson, OH",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/North-Jackson-OH/Summer-2027-Engineering-Intern_R17861",
-    "date_found": "2026-09-15",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "TTM Technologies",
-    "title": "Summer 2027 Engineering Intern",
     "location": "San Diego, CA",
     "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/San-Diego-CA/Summer-2027-Engineering-Intern_R18261",
     "date_found": "2026-10-07",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "TTM Technologies",
-    "title": "Summer 2027 Engineering Intern",
-    "location": "North Jackson, OH",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/North-Jackson-OH/Summer-2027-Engineering-Intern_R18664",
-    "date_found": "2026-10-31",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "TTM Technologies",
-    "title": "Summer 2027 Process Engineering Internship",
-    "location": "Sterling, VA",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Sterling-VA/Summer-2027-Process-Engineering-Internship_R17822",
-    "date_found": "2026-08-31",
     "disciplines": [],
     "category": "engineering"
   },
@@ -12036,21 +12054,10 @@
     "company": "Two Six Technologies",
     "title": "Summer Research Intern",
     "location": "Arlington, Virginia",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6228304004",
-    "date_found": "2026-10-28",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6288562004",
+    "date_found": "2026-12-15",
     "disciplines": [
-      "Trusted Electronics & Effects (TE2)"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Two Six Technologies",
-    "title": "Summer Research Intern",
-    "location": "Arlington, Virginia",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004",
-    "date_found": "2026-11-03",
-    "disciplines": [
-      "TE2 Trusted Electronics - Secure Comms"
+      "TE2 - Trusted Electronics"
     ],
     "category": "engineering"
   },
@@ -12069,10 +12076,21 @@
     "company": "Two Six Technologies",
     "title": "Summer Research Intern",
     "location": "Arlington, Virginia",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6288562004",
-    "date_found": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6228304004",
+    "date_found": "2026-10-28",
     "disciplines": [
-      "TE2 - Trusted Electronics"
+      "Trusted Electronics & Effects (TE2)"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Two Six Technologies",
+    "title": "Summer Research Intern",
+    "location": "Arlington, Virginia",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004",
+    "date_found": "2026-11-03",
+    "disciplines": [
+      "TE2 Trusted Electronics - Secure Comms"
     ],
     "category": "engineering"
   },
