@@ -228,48 +228,30 @@
   },
   {
     "company": "AeroVironment",
-    "title": "Aeromechanical Engineering Intern",
-    "location": "Huntsville, AL",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Huntsville-AL/Aeromechanical-Engineering-Intern_8786",
-    "date_found": "2026-09-23",
+    "title": "Data Analytics and GenAI Intern",
+    "location": "Albuquerque, NM",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
+    "date_found": "2026-12-23",
     "disciplines": [],
-    "category": "engineering"
+    "category": "software"
   },
   {
     "company": "AeroVironment",
-    "title": "Aeromechanical Engineering Intern",
-    "location": "Moorpark, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Aeromechanical-Engineering-Intern_9217",
-    "date_found": "2026-10-29",
+    "title": "Data Analytics and GenAI Intern",
+    "location": "Simi Valley, CA",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+    "date_found": "2026-12-23",
     "disciplines": [],
-    "category": "engineering"
+    "category": "software"
   },
   {
     "company": "AeroVironment",
-    "title": "Business Development Intern",
+    "title": "Digital Business Technology Infrastructure (DBT) Intern",
     "location": "Germantown, MD",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Germantown-MD/Business-Development-Intern_8539",
-    "date_found": "2026-08-25",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Germantown-MD/Digital-Business-Technology-Infrastructure--DBT--Intern_8883",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "non-engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Electrical Engineer Intern",
-    "location": "Pottstown, PA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Pottstown-PA/Electrical-Engineer-Intern_9103",
-    "date_found": "2026-10-17",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Electrical Engineering Intern",
-    "location": "Petaluma, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Petaluma-CA/Electrical-Engineering-Intern_9037",
-    "date_found": "2026-10-08",
-    "disciplines": [],
-    "category": "engineering"
   },
   {
     "company": "AeroVironment",
@@ -283,9 +265,27 @@
   {
     "company": "AeroVironment",
     "title": "Electrical Engineering Intern",
-    "location": "Sunrise, FL",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Sunrise-FL/Electrical-Engineering-Intern_9185",
-    "date_found": "2026-10-28",
+    "location": "Moorpark, CA",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Electrical-Engineering-Intern_9633",
+    "date_found": "2026-12-23",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "AeroVironment",
+    "title": "Electrical Engineering Intern",
+    "location": "San Luis Obispo, CA",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639",
+    "date_found": "2026-12-23",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "AeroVironment",
+    "title": "Electrical Engineering Intern",
+    "location": "Simi Valley, CA",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Electrical-Engineering-Intern_8788",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -300,28 +300,10 @@
   },
   {
     "company": "AeroVironment",
-    "title": "Field Service Representative Intern",
-    "location": "Germantown, MD",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Germantown-MD/Field-Service-Representative-Intern_9262",
-    "date_found": "2026-11-03",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Field Service Representative Intern",
-    "location": "Germantown, MD",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Germantown-MD/Field-Service-Representative-Intern_9263",
-    "date_found": "2026-11-03",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Finance Systems Intern",
+    "title": "Finance Intern",
     "location": "Simi Valley, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Finance-Systems-Intern_8899",
-    "date_found": "2026-10-17",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Finance-Intern_9606",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "non-engineering"
   },
@@ -331,15 +313,6 @@
     "location": "Simi Valley, CA",
     "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/GNC---Autonomy-Engineering-Intern_9222",
     "date_found": "2026-10-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "GNC / Autonomy Engineering Intern",
-    "location": "Lawrence, KS",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Lawrence-KS/GNC---Autonomy-Engineering-Intern_9363",
-    "date_found": "2026-11-11",
     "disciplines": [],
     "category": "engineering"
   },
@@ -364,15 +337,6 @@
   {
     "company": "AeroVironment",
     "title": "Manufacturing Engineering Intern",
-    "location": "Pottstown, PA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Pottstown-PA/Manufacturing-Engineering-Intern_9104",
-    "date_found": "2026-10-17",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Manufacturing Engineering Intern",
     "location": "Petaluma, CA",
     "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Petaluma-CA/Manufacturing-Engineering-Intern_8792",
     "date_found": "2026-10-28",
@@ -381,10 +345,10 @@
   },
   {
     "company": "AeroVironment",
-    "title": "Mechanical Engineering Intern",
-    "location": "Pottstown, PA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Pottstown-PA/Mechanical-Engineering-Intern_8627",
-    "date_found": "2026-09-10",
+    "title": "Manufacturing Engineering Intern",
+    "location": "Simi Valley, CA",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Manufacturing-Engineering-Intern_8795",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -408,37 +372,19 @@
   },
   {
     "company": "AeroVironment",
-    "title": "Production Engineering Intern",
+    "title": "Mechanical Engineering Intern -Titan",
+    "location": "San Diego, CA",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201",
+    "date_found": "2026-12-23",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "AeroVironment",
+    "title": "Product Engineering Intern",
     "location": "Simi Valley, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Production-Engineering-Intern_8887",
-    "date_found": "2026-09-29",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Quality Engineer Intern",
-    "location": "Petaluma, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Petaluma-CA/Quality-Engineer-Intern_9073",
-    "date_found": "2026-10-08",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Quality Engineering Intern",
-    "location": "Simi Valley, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Quality-Engineering-Intern_8586",
-    "date_found": "2026-09-10",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Quality Engineering Intern",
-    "location": "13 Locations",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Quality-Engineering-Intern_8618",
-    "date_found": "2026-09-16",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -463,36 +409,9 @@
   {
     "company": "AeroVironment",
     "title": "Software Engineering Intern",
-    "location": "Simi Valley, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Software-Engineering-Intern_8813",
-    "date_found": "2026-09-22",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Software Engineering Intern",
     "location": "Sunrise, FL",
     "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Sunrise-FL/Software-Engineering-Intern_8797",
     "date_found": "2026-09-30",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Software Engineering Intern",
-    "location": "Moorpark, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Software-Engineering-Intern_9094",
-    "date_found": "2026-10-17",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Software Engineering Intern",
-    "location": "Minneapolis, MN",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Minneapolis-MN/Software-Engineering-Intern_8940",
-    "date_found": "2026-10-21",
     "disciplines": [],
     "category": "software"
   },
@@ -508,74 +427,38 @@
   {
     "company": "AeroVironment",
     "title": "Software Engineering Intern",
-    "location": "Lawrence, KS",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Lawrence-KS/Software-Engineering-Intern_9360",
-    "date_found": "2026-11-11",
+    "location": "Moorpark, CA",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Software-Engineering-Intern_8620",
+    "date_found": "2026-12-23",
+    "disciplines": [],
+    "category": "software"
+  },
+  {
+    "company": "AeroVironment",
+    "title": "Software Engineering Intern - Underwater Robotics",
+    "location": "Pottstown, PA",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626",
+    "date_found": "2026-12-23",
+    "disciplines": [],
+    "category": "software"
+  },
+  {
+    "company": "AeroVironment",
+    "title": "Software Quality Assurance Engineering Intern",
+    "location": "Melbourne, FL",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "software"
   },
   {
     "company": "AeroVironment",
     "title": "Summer 2027 Autonomy & Robotics Engineering Intern",
-    "location": "13 Locations",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8556",
-    "date_found": "2026-10-08",
+    "location": "Moorpark, CA",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Summer 2027 Electrical Engineering Intern",
-    "location": "",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Summer-2027-Electrical-Engineering-Intern_8557",
-    "date_found": "2026-09-01",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Summer 2027 Embedded Software Engineering Intern",
-    "location": "15 Locations",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Summer-2027-Embedded-Software-Engineering-Intern_8388",
-    "date_found": "2026-09-01",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Summer 2027 GNC / Autonomy Intern",
-    "location": "14 Locations",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Summer-2027-GNC---Autonomy-Intern_8610",
-    "date_found": "2026-09-01",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Summer 2027 Machine Learning Intern",
-    "location": "2 Locations",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Minneapolis-MN/Summer-2027-Machine-Learning-Intern_8389",
-    "date_found": "2026-09-01",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Summer 2027 Manufacturing Engineering Intern",
-    "location": "14 Locations",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Summer-2027-Manufacturing-Engineering-Intern_8608",
-    "date_found": "2026-09-01",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Summer 2027 Software Engineering Intern",
-    "location": "14 Locations",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Summer-2027-Software-Engineering-Intern_8611",
-    "date_found": "2026-09-01",
-    "disciplines": [],
-    "category": "software"
   },
   {
     "company": "AeroVironment",
@@ -585,15 +468,6 @@
     "date_found": "2026-09-16",
     "disciplines": [],
     "category": "software"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Systems Engineering Intern",
-    "location": "Petaluma, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Petaluma-CA/Systems-Engineering-Intern_8592",
-    "date_found": "2026-09-10",
-    "disciplines": [],
-    "category": "engineering"
   },
   {
     "company": "AeroVironment",
@@ -619,24 +493,6 @@
     "location": "Simi Valley, CA",
     "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Test-Product-Engineering-Intern_8537",
     "date_found": "2026-09-16",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Titan-SV Software Engineer Intern",
-    "location": "Leesburg, VA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Leesburg-VA/Titan-SV-Software-Engineer-Intern_8901",
-    "date_found": "2026-09-30",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "AeroVironment",
-    "title": "Washington Operations Intern",
-    "location": "Arlington, VA",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Arlington-VA/Washington-Operations-Intern_8858",
-    "date_found": "2026-09-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -1026,22 +882,22 @@
   {
     "company": "Anduril",
     "title": "2027 Product Sourcing Engineer Intern",
-    "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
-    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007",
-    "date_found": "2026-10-21",
+    "location": "Bellevue, Washington, United States; Costa Mesa, California, United States",
+    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007",
+    "date_found": "2026-12-16",
     "disciplines": [
-      "Templates : Intern"
+      "Hardware Operations : Supply Chain : Program Management"
     ],
     "category": "engineering"
   },
   {
     "company": "Anduril",
     "title": "2027 Product Sourcing Engineer Intern",
-    "location": "Bellevue, Washington, United States; Costa Mesa, California, United States",
-    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007",
-    "date_found": "2026-12-16",
+    "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
+    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007",
+    "date_found": "2026-10-21",
     "disciplines": [
-      "Hardware Operations : Supply Chain : Program Management"
+      "Templates : Intern"
     ],
     "category": "engineering"
   },
@@ -1712,15 +1568,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Contracts Intern III Summer 2027 Austin TX",
-    "location": "Austin, Texas, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131846BR/Contracts-Intern-III-Summer-2027-Austin-TX",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Contracts Intern Summer 2027 Cedar Rapids IA",
     "location": "Cedar Rapids, Iowa, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131487BR/Contracts-Intern-Summer-2027-Cedar-Rapids-IA",
@@ -1748,15 +1595,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027 Greenlawn NY Hybrid",
-    "location": "Greenlawn, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131581BR/Contracts-Intern-Summer-2027-Greenlawn-NY-Hybrid",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Contracts Intern Summer 2027 New Hampshire",
     "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131749BR/Contracts-Intern-Summer-2027-New-Hampshire",
@@ -1770,15 +1608,6 @@
     "location": "Wayne, New Jersey, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131580BR/Contracts-Intern-Summer-2027-Wayne-NJ",
     "date_found": "2026-11-11",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Customer Analyst Intern Summer 2027",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132613BR/Customer-Analyst-Intern-Summer-2027",
-    "date_found": "2026-12-21",
     "disciplines": [],
     "category": "non-engineering"
   },
@@ -1802,46 +1631,10 @@
   },
   {
     "company": "BAE Systems",
-    "title": "ECAD Designer Internship Winter Spring 2027",
-    "location": "Cedar Rapids, Iowa, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132343BR/ECAD-Designer-Internship-Winter-Spring-2027",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Eclipse RF Business and Site Operations Intern Co op Spring 2027",
     "location": "Dallas, Texas, United States",
     "url": "https://jobs.baesystems.com/global/en/job/133059BR/Eclipse-RF-Business-and-Site-Operations-Intern-Co-op-Spring-2027",
     "date_found": "2026-12-23",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Electrical Engineering Electronics Technology Test Intern Co op 2027 Part Time",
-    "location": "Greenlawn, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132147BR/Electrical-Engineering-Electronics-Technology-Test-Intern-Co-op-2027-Part-Time",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Electrical Engineering Intern C4ISR Summer 2027",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132843BR/Electrical-Engineering-Intern-C4ISR-Summer-2027",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Electrical Engineering Intern Summer 2027",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132825BR/Electrical-Engineering-Intern-Summer-2027",
-    "date_found": "2026-12-21",
     "disciplines": [],
     "category": "engineering"
   },
@@ -1875,18 +1668,18 @@
   {
     "company": "BAE Systems",
     "title": "Electronic Systems Finance Intern III Summer 2027 Hybrid",
-    "location": "Endicott, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/129132BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
-    "date_found": "2026-12-12",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/130393BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
+    "date_found": "2026-12-01",
     "disciplines": [],
     "category": "engineering"
   },
   {
     "company": "BAE Systems",
     "title": "Electronic Systems Finance Intern III Summer 2027 Hybrid",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/130393BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
-    "date_found": "2026-12-01",
+    "location": "Endicott, New York, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129132BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid",
+    "date_found": "2026-12-12",
     "disciplines": [],
     "category": "engineering"
   },
@@ -1898,24 +1691,6 @@
     "date_found": "2026-12-03",
     "disciplines": [],
     "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Embedded Software Engineering Co Op II Summer Fall 2027 Navigation and Sensor Systems",
-    "location": "Cedar Rapids, Iowa, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/129771BR/Embedded-Software-Engineering-Co-Op-II-Summer-Fall-2027-Navigation-and-Sensor-Systems",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Embedded Software Engineering Co Op III Summer Fall 2027 Navigation and Sensor Systems",
-    "location": "Cedar Rapids, Iowa, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/129772BR/Embedded-Software-Engineering-Co-Op-III-Summer-Fall-2027-Navigation-and-Sensor-Systems",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "software"
   },
   {
     "company": "BAE Systems",
@@ -1955,15 +1730,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Finance Intern III Summer 2027",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/133152BR/Finance-Intern-III-Summer-2027",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Forensic Analyst Intern",
     "location": "San Diego, California, United States",
     "url": "https://jobs.baesystems.com/global/en/job/133532BR/Forensic-Analyst-Intern",
@@ -1993,26 +1759,8 @@
     "company": "BAE Systems",
     "title": "Industrial Engineering Intern II Summer 2027 Nashua NH",
     "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131674BR/Industrial-Engineering-Intern-II-Summer-2027-Nashua-NH",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Industrial Engineering Intern II Summer 2027 Nashua NH",
-    "location": "Nashua, New Hampshire, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131670BR/Industrial-Engineering-Intern-II-Summer-2027-Nashua-NH",
     "date_found": "2026-12-22",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Industrial Engineering Intern III Summer 2027 Greenlawn NY",
-    "location": "Greenlawn, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131950BR/Industrial-Engineering-Intern-III-Summer-2027-Greenlawn-NY",
-    "date_found": "2026-11-11",
     "disciplines": [],
     "category": "engineering"
   },
@@ -2027,30 +1775,12 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Learning and Development HR Intern Summer 2027",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132187BR/Learning-and-Development-HR-Intern-Summer-2027",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Logistics Intern III Onsite",
     "location": "Austin, Texas, United States",
     "url": "https://jobs.baesystems.com/global/en/job/129220BR/Logistics-Intern-III-Onsite",
     "date_found": "2026-12-14",
     "disciplines": [],
     "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "MCAD Designer Internship Winter Spring 2027",
-    "location": "Cedar Rapids, Iowa, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132349BR/MCAD-Designer-Internship-Winter-Spring-2027",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "engineering"
   },
   {
     "company": "BAE Systems",
@@ -2099,15 +1829,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Operations Program Management Intern III Summer 2027 Onsite",
-    "location": "Greenlawn, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/129685BR/Operations-Program-Management-Intern-III-Summer-2027-Onsite",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Payloads Systems Intern Summer 2027",
     "location": "Broomfield, Colorado, United States",
     "url": "https://jobs.baesystems.com/global/en/job/134002BR/Payloads-Systems-Intern-Summer-2027",
@@ -2117,64 +1838,10 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Program Management Intern III Summer 2027 Wayne NJ",
-    "location": "Wayne, New Jersey, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131963BR/Program-Management-Intern-III-Summer-2027-Wayne-NJ",
-    "date_found": "2026-10-30",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Program Quality Engineering Intern III Summer 2027 San Diego CA",
     "location": "San Diego, California, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131046BR/Program-Quality-Engineering-Intern-III-Summer-2027-San-Diego-CA",
     "date_found": "2026-11-17",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Programmer Analyst Intern Summer 2027",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132614BR/Programmer-Analyst-Intern-Summer-2027",
-    "date_found": "2026-11-26",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Quality Engineering Intern II Summer 2027 Cedar Rapids IA",
-    "location": "Cedar Rapids, Iowa, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131041BR/Quality-Engineering-Intern-II-Summer-2027-Cedar-Rapids-IA",
-    "date_found": "2026-10-28",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Quality Engineering Intern III Summer 2027 Endicott NY",
-    "location": "Endicott, New York, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131044BR/Quality-Engineering-Intern-III-Summer-2027-Endicott-NY",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Quality Engineering Intern III Summer 2027 San Diego CA",
-    "location": "San Diego, California, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131043BR/Quality-Engineering-Intern-III-Summer-2027-San-Diego-CA",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Research Engineering Intern IV Summer 2027 Onsite",
-    "location": "Merrimack, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131390BR/Research-Engineering-Intern-IV-Summer-2027-Onsite",
-    "date_found": "2026-12-21",
     "disciplines": [],
     "category": "engineering"
   },
@@ -2207,24 +1874,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Software Engineering Intern II Summer 2027 Onsite",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/128054BR/Software-Engineering-Intern-II-Summer-2027-Onsite",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Software Engineering Intern III Summer 2027",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/127189BR/Software-Engineering-Intern-III-Summer-2027",
-    "date_found": "2026-12-21",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Software Engineering Intern III Summer 2027 Onsite",
     "location": "San Diego, California, United States",
     "url": "https://jobs.baesystems.com/global/en/job/129576BR/Software-Engineering-Intern-III-Summer-2027-Onsite",
@@ -2249,15 +1898,6 @@
     "date_found": "2026-12-16",
     "disciplines": [],
     "category": "software"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Space Systems Mission Engineering Intern Summer 2027",
-    "location": "Broomfield, Colorado, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132328BR/Space-Systems-Mission-Engineering-Intern-Summer-2027",
-    "date_found": "2026-12-22",
-    "disciplines": [],
-    "category": "engineering"
   },
   {
     "company": "BAE Systems",
@@ -2288,19 +1928,19 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Supply Chain Intern III Summer 2027 Wayne NJ",
-    "location": "Wayne, New Jersey, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131955BR/Supply-Chain-Intern-III-Summer-2027-Wayne-NJ",
-    "date_found": "2026-12-21",
+    "title": "Systems Engineering Internship Summer 2027",
+    "location": "Hudson, New Hampshire, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/132795BR/Systems-Engineering-Internship-Summer-2027",
+    "date_found": "2026-12-02",
     "disciplines": [],
-    "category": "non-engineering"
+    "category": "engineering"
   },
   {
     "company": "BAE Systems",
     "title": "Systems Engineering Internship Summer 2027",
     "location": "Hudson, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/132795BR/Systems-Engineering-Internship-Summer-2027",
-    "date_found": "2026-12-02",
+    "url": "https://jobs.baesystems.com/global/en/job/134135BR/Systems-Engineering-Internship-Summer-2027",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -3617,15 +3257,6 @@
   },
   {
     "company": "GE Aerospace",
-    "title": "Design Engineering Intern Bohemia NY Summer 2027",
-    "location": "Bohemia, New York, United States of America",
-    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5042864EXTERNALENGLOBAL/Design-Engineering-Intern-Bohemia-NY-Summer-2027",
-    "date_found": "2026-12-22",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "GE Aerospace",
     "title": "Digital Systems Engineering Intern Bohemia NY Summer 2027",
     "location": "Bohemia, New York, United States of America",
     "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5042961EXTERNALENGLOBAL/Digital-Systems-Engineering-Intern-Bohemia-NY-Summer-2027",
@@ -3644,10 +3275,10 @@
   },
   {
     "company": "GE Aerospace",
-    "title": "GE Aerospace Research 2027 Internship Enterprise Optimization",
+    "title": "GE Aerospace Research 2027 Internship Electric Machines and Systems",
     "location": "Niskayuna, New York, United States of America",
-    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044005EXTERNALENGLOBAL/GE-Aerospace-Research-2027-Internship-Enterprise-Optimization",
-    "date_found": "2026-12-22",
+    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044049EXTERNALENGLOBAL/GE-Aerospace-Research-2027-Internship-Electric-Machines-and-Systems",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -3657,15 +3288,6 @@
     "location": "Niskayuna, New York, United States of America",
     "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044534EXTERNALENGLOBAL/GE-Aerospace-Research-2027-Internship-Power-Controls-Systems",
     "date_found": "2026-12-12",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "GE Aerospace",
-    "title": "GE Aerospace Research Advanced Manufacturing Lab Inspection Technologies 2027 Internship",
-    "location": "Niskayuna, New York, United States of America",
-    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044764EXTERNALENGLOBAL/GE-Aerospace-Research-Advanced-Manufacturing-Lab-Inspection-Technologies-2027-Internship",
-    "date_found": "2026-12-22",
     "disciplines": [],
     "category": "engineering"
   },
@@ -3720,6 +3342,15 @@
     "location": "Hooksett, New Hampshire, United States of America",
     "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5041386EXTERNALENGLOBAL/Manufacturing-Supply-Chain-Intern-Hooksett-NH-Summer-2027",
     "date_found": "2026-10-17",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "GE Aerospace",
+    "title": "Propulsion Performance Engineering Intern Bohemia NY Summer 2027",
+    "location": "Bohemia, New York, United States of America",
+    "url": "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5042754EXTERNALENGLOBAL/Propulsion-Performance-Engineering-Intern-Bohemia-NY-Summer-2027",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -4163,6 +3794,15 @@
     "date_found": "2026-11-11",
     "disciplines": [],
     "category": "engineering"
+  },
+  {
+    "company": "HII",
+    "title": "Summer 2027 Internship - DevOps Engineer (Hybrid) - 31260",
+    "location": "Columbia, MD, Maryland, United States",
+    "url": "https://jobs.hii-tsd.com/job/Columbia%2C-MD-Summer-2027-Internship-DevOps-Engineer-%28Hybrid%29-31260-Mary/1453338100/",
+    "date_found": "2026-12-23",
+    "disciplines": [],
+    "category": "software"
   },
   {
     "company": "Hermeus",
@@ -5252,15 +4892,6 @@
   },
   {
     "company": "Idaho National Laboratory",
-    "title": "Data Science Intern- Summer 2027",
-    "location": "Idaho Falls, ID, United States",
-    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2504",
-    "date_found": "2026-12-10",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "Idaho National Laboratory",
     "title": "Department of Energy Space Reactor Program Internship - Summer 2027",
     "location": "Idaho Falls, ID, United States",
     "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2346",
@@ -6145,6 +5776,15 @@
   },
   {
     "company": "MIT Lincoln Laboratory",
+    "title": "Summer Research Program Intern 2027, Applied Space Systems (Group 09-97)",
+    "location": "Lexington, MA, US",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Applied-Space-Systems-%28Group-09-97%29-MA-02420/1461051700/",
+    "date_found": "2026-12-23",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "MIT Lincoln Laboratory",
     "title": "Summer Research Program Intern 2027, Biological and Chemical Technologies (Group 02-23)",
     "location": "Lexington, MA, US",
     "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Biological-and-Chemical-Technologies-%28Group-02-23%29-MA-02420/1442387900/",
@@ -6390,8 +6030,8 @@
     "company": "MIT Lincoln Laboratory",
     "title": "Summer Research Program Intern 2027, Tactical Autonomy (Group 10-03)",
     "location": "Lexington, MA, US",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Tactical-Autonomy-%28Group-10-03%29-MA-02420/1456506000/",
-    "date_found": "2026-12-08",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Tactical-Autonomy-%28Group-10-03%29-MA-02420/1439585400/",
+    "date_found": "2026-10-17",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6399,8 +6039,8 @@
     "company": "MIT Lincoln Laboratory",
     "title": "Summer Research Program Intern 2027, Tactical Autonomy (Group 10-03)",
     "location": "Lexington, MA, US",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Tactical-Autonomy-%28Group-10-03%29-MA-02420/1439585400/",
-    "date_found": "2026-10-17",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Tactical-Autonomy-%28Group-10-03%29-MA-02420/1456506000/",
+    "date_found": "2026-12-08",
     "disciplines": [],
     "category": "engineering"
   },
@@ -8163,6 +7803,15 @@
   },
   {
     "company": "Parsons",
+    "title": "Computer Engineer Internship (Summer 2027)",
+    "location": "Huntsville, Alabama",
+    "url": "https://jobs.parsons.com/jobs/computer-engineer-internship-summer-2027-huntsville-r-189637-jobs--internship-program--",
+    "date_found": "2026-12-23",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Parsons",
     "title": "Construction Engineering Intern - Summer 2027",
     "location": "Westminster, Colorado",
     "url": "https://jobs.parsons.com/jobs/construction-engineering-intern-summer-2027-westminster-r-185972-jobs--internship-program--",
@@ -8343,6 +7992,15 @@
   },
   {
     "company": "Parsons",
+    "title": "SOX Intern Summer 2027 (6 months)",
+    "location": "Virtual, Virginia",
+    "url": "https://jobs.parsons.com/jobs/sox-intern-summer-2027-6-months-virtual-r-189390-jobs--internship-program--",
+    "date_found": "2026-12-23",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Parsons",
     "title": "STRUCTURAL ENGINEER INTERN",
     "location": "Atlanta, Georgia",
     "url": "https://jobs.parsons.com/jobs/structural-engineer-intern-atlanta-r-189270-jobs--internship-program--",
@@ -8410,6 +8068,15 @@
     "location": "Akron, Ohio",
     "url": "https://jobs.parsons.com/jobs/transportation-engineering-co-op-summer-2027-akron-r-188171-jobs--internship-program--",
     "date_found": "2026-11-25",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "Parsons",
+    "title": "Transportation Engineering Intern",
+    "location": "San Diego, California",
+    "url": "https://jobs.parsons.com/jobs/transportation-engineering-intern-san-diego-r-189678-jobs--internship-program--",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -10370,22 +10037,22 @@
   {
     "company": "Rocket Lab",
     "title": "Manufacturing Engineering Intern Summer 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
-    "date_found": "2026-09-16",
+    "location": "Wallops Island, VA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
+    "date_found": "2026-09-17",
     "disciplines": [
-      "2261 SSC Manufacturing Engineering"
+      "2248 Neutron - WDC Production"
     ],
     "category": "engineering"
   },
   {
     "company": "Rocket Lab",
     "title": "Manufacturing Engineering Intern Summer 2027",
-    "location": "Wallops Island, VA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003",
-    "date_found": "2026-09-17",
+    "location": "Middle River, MD",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
+    "date_found": "2026-09-16",
     "disciplines": [
-      "2248 Neutron - WDC Production"
+      "2261 SSC Manufacturing Engineering"
     ],
     "category": "engineering"
   },
@@ -10513,6 +10180,17 @@
   {
     "company": "Rocket Lab",
     "title": "Systems Engineering Intern Summer 2027",
+    "location": "Pasadena, CA",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+    "date_found": "2026-09-17",
+    "disciplines": [
+      "4015 USA Space Systems"
+    ],
+    "category": "engineering"
+  },
+  {
+    "company": "Rocket Lab",
+    "title": "Systems Engineering Intern Summer 2027",
     "location": "Chantilly, VA",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
     "date_found": "2026-09-17",
@@ -10529,17 +10207,6 @@
     "date_found": "2026-09-17",
     "disciplines": [
       "106 OS - Design Engineering"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Systems Engineering Intern Summer 2027",
-    "location": "Pasadena, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
-    "date_found": "2026-09-17",
-    "disciplines": [
-      "4015 USA Space Systems"
     ],
     "category": "engineering"
   },
@@ -12309,10 +11976,10 @@
     "company": "Two Six Technologies",
     "title": "Summer Research Intern",
     "location": "Arlington, Virginia",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6228304004",
-    "date_found": "2026-10-28",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004",
+    "date_found": "2026-11-03",
     "disciplines": [
-      "Trusted Electronics & Effects (TE2)"
+      "TE2 Trusted Electronics - Secure Comms"
     ],
     "category": "engineering"
   },
@@ -12320,10 +11987,10 @@
     "company": "Two Six Technologies",
     "title": "Summer Research Intern",
     "location": "Arlington, Virginia",
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004",
-    "date_found": "2026-11-03",
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6228304004",
+    "date_found": "2026-10-28",
     "disciplines": [
-      "TE2 Trusted Electronics - Secure Comms"
+      "Trusted Electronics & Effects (TE2)"
     ],
     "category": "engineering"
   },
@@ -12459,17 +12126,6 @@
   },
   {
     "company": "Varda Space Industries",
-    "title": "Manufacturing Engineering Internship - Spring 2027",
-    "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003?gh_jid=7824767003",
-    "date_found": "2026-12-16",
-    "disciplines": [
-      "Internships"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Varda Space Industries",
     "title": "Manufacturing Engineering Internship - Summer 2027",
     "location": "El Segundo, California, United States",
     "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003",
@@ -12484,17 +12140,6 @@
     "title": "Pharmaceutical Lab Internship (Crystallization) Summer 2027",
     "location": "El Segundo, California, United States",
     "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003?gh_jid=8040897003",
-    "date_found": "2026-12-16",
-    "disciplines": [
-      "Internships"
-    ],
-    "category": "engineering"
-  },
-  {
-    "company": "Varda Space Industries",
-    "title": "Site Reliability Internship - Spring 2027",
-    "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003?gh_jid=7824814003",
     "date_found": "2026-12-16",
     "disciplines": [
       "Internships"
@@ -12795,9 +12440,9 @@
   {
     "company": "X-energy",
     "title": "Mechanical Engineering Intern",
-    "location": "Rockville, MD",
-    "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Rockville-MD/Mechanical-Engineering-Intern_R101489",
-    "date_found": "2026-12-19",
+    "location": "Gaithersburg, MD",
+    "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Gaithersburg-MD/Mechanical-Engineering-Intern_R101489",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -12809,15 +12454,6 @@
     "date_found": "2026-12-19",
     "disciplines": [],
     "category": "engineering"
-  },
-  {
-    "company": "X-energy",
-    "title": "Project Controls and Project Management Intern",
-    "location": "Gaithersburg, MD",
-    "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Gaithersburg-MD/Project-Controls-and-Project-Management-Intern_R101488-1",
-    "date_found": "2026-12-19",
-    "disciplines": [],
-    "category": "non-engineering"
   },
   {
     "company": "X-energy",
